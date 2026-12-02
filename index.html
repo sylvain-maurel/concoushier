@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concoursier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: enjoué mais net, un carnet de concouriste qu'on ouvre chaque matin
+   IDEA: un carnet de tickets de tombola — chaque concours est un ticket à souche détachable
+   PICTURE: la pile de tickets elle-même, souche jaune avec le compte à rebours géant
+   COLOUR and TYPE: rouge tombola plein bandeau, tickets blancs, souche jaune soleil ; Rubik pour les chiffres, Inter pour le texte
+   LAYOUT: bandeau rouge (titre + 4 chiffres + Actualiser), onglets, filtres, grille de tickets ; tout empilé sous 600px */
+:root{color-scheme:light dark;
+--bg:light-dark(#fbf7f4,#140c12);--ink:light-dark(#1d1420,#f6eef1);--mute:light-dark(#6b5d66,#b7a6b0);
+--red:#d62839;--red2:light-dark(#b81d2e,#ff5a68);--sun:#ffc93c;--sunink:#2a1a00;
+--tk:light-dark(#ffffff,#22161e);--line:light-dark(#eadfe3,#3a2a34);--chip:light-dark(#f3e9ec,#2d1f28);--ok:light-dark(#1f7a4d,#5fd39b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:Rubik,Inter,sans-serif}
+a{color:inherit}
+button,input,select,textarea{font:inherit;font-size:16px;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.top{background:var(--red);color:#fff;padding:clamp(20px,3.5vw,40px) max(5vw,16px) 0}
+.top .row{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;max-width:1240px;margin:auto}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0;font-weight:800;letter-spacing:-.01em}
+.sub{margin:6px 0 0;opacity:.9;font-size:15px}
+.refresh{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.btn{min-height:44px;padding:0 18px;border-radius:999px;border:0;font-weight:600;background:var(--chip);display:inline-flex;align-items:center;gap:8px;text-decoration:none;white-space:nowrap}
+.btn.sun{background:var(--sun);color:var(--sunink)}
+.btn.red{background:var(--red);color:#fff}
+.btn.ghost{background:transparent;border:1.5px solid var(--line)}
+.btn[disabled]{opacity:.6;cursor:wait}
+#status{font-size:13px;opacity:.92;text-align:right;max-width:340px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;max-width:1240px;margin:22px auto 0}
+.stat{background:rgba(0,0,0,.14);padding:14px 16px 16px}
+.stat:first-child{border-radius:14px 0 0 0}.stat:last-child{border-radius:0 14px 0 0}
+.stat b{display:block;font:800 clamp(26px,4vw,40px)/1 Rubik,sans-serif}
+.stat span{font-size:13px;opacity:.9}
+nav.tabs{display:flex;gap:4px;max-width:1240px;margin:auto;overflow-x:auto;padding:0 max(5vw,16px)}
+nav.tabs a{flex:none;padding:12px 16px;font-weight:600;text-decoration:none;border-bottom:3px solid transparent;color:var(--mute)}
+nav.tabs a[aria-current=page]{color:var(--ink);border-color:var(--red)}
+.navwrap{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+main{max-width:1240px;margin:auto;padding:20px max(5vw,16px) 80px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.bar input[type=search]{flex:1 1 220px;min-height:44px;padding:0 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--tk)}
+select{min-height:44px;padding:0 10px;border-radius:12px;border:1.5px solid var(--line);background:var(--tk)}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:16px}
+.chip{flex:none;min-height:38px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:transparent;font-size:14px;font-weight:500}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:14px}
+.tk{display:grid;grid-template-columns:92px minmax(0,1fr);background:var(--tk);border:1px solid var(--line);border-radius:14px;overflow:hidden;position:relative;transition:transform .15s}
+.tk:hover{transform:translateY(-2px)}
+.stub{background:var(--sun);color:var(--sunink);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px 6px;position:relative;border-right:2px dashed rgba(0,0,0,.25)}
+.stub::before,.stub::after{content:"";position:absolute;right:-9px;width:16px;height:16px;border-radius:50%;background:var(--bg)}
+.stub::before{top:-8px}.stub::after{bottom:-8px}
+.stub b{font:800 30px/1 Rubik,sans-serif}
+.stub small{font-size:12px;font-weight:600;line-height:1.2;margin-top:4px}
+.tk.urg .stub{background:var(--red);color:#fff}
+.tk.none .stub{background:var(--chip);color:var(--mute)}
+.tk.done{opacity:.62}
+.tbody{padding:12px 14px 12px 16px;display:flex;flex-direction:column;gap:6px}
+.org{font-size:13px;color:var(--mute);font-weight:600;display:flex;gap:8px;justify-content:space-between}
+.tk h3{font-size:17px;line-height:1.25;margin:0;font-weight:700}
+.prize{font-size:15px;margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px;background:var(--chip);white-space:nowrap}
+.tag.buy{background:light-dark(#ffe4e6,#4a1c24);color:var(--red2)}
+.tag.new{background:var(--sun);color:var(--sunink)}
+.tag.ok{background:light-dark(#dcf3e6,#173a29);color:var(--ok)}
+.note{font-size:13px;color:var(--mute);margin:0}
+.acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.acts .btn{min-height:40px;padding:0 14px;font-size:14px}
+.ico{width:44px;padding:0;justify-content:center}
+.ico svg{width:20px;height:20px}
+.fav svg{fill:var(--sun);stroke:var(--sunink)}
+.stamp{position:absolute;top:10px;right:-30px;transform:rotate(18deg);background:var(--ok);color:#fff;font:700 11px/1 Inter,sans-serif;padding:5px 34px;pointer-events:none}
+.empty{padding:40px 20px;text-align:center;color:var(--mute);border:2px dashed var(--line);border-radius:14px}
+.prog{height:14px;background:var(--chip);border-radius:99px;overflow:hidden;margin:8px 0 18px}
+.prog i{display:block;height:100%;background:var(--red);border-radius:99px;transition:width .4s}
+.daily{display:flex;flex-direction:column;gap:8px}
+.drow{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--tk);border:1px solid var(--line);border-radius:12px;padding:8px 12px}
+.check{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:transparent;display:grid;place-items:center}
+.check[aria-pressed=true]{background:var(--ok);border-color:var(--ok);color:#fff}
+.drow h3{font-size:16px;margin:0}.drow p{margin:0;font-size:13px;color:var(--mute)}
+.big{font:800 clamp(40px,7vw,64px)/1 Rubik,sans-serif}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 6px}
+.lead{color:var(--mute);margin:0 0 16px}
+table{width:100%;border-collapse:collapse;background:var(--tk);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
+td.n,th.n{text-align:right;white-space:nowrap}
+.panel{background:var(--tk);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}
+label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:500}
+label input,label select,textarea{min-height:44px;padding:8px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);width:100%}
+.inline{flex-direction:row;align-items:center;gap:8px}.inline input{width:auto;min-height:0}
+.pf{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end}
+.srcs li{margin-bottom:6px;overflow-wrap:anywhere}
+#modal{position:fixed;inset:0;background:rgba(10,5,10,.55);display:none;align-items:center;justify-content:center;padding:16px;z-index:20}
+#modal.on{display:flex}
+#modal .box{background:var(--tk);border-radius:16px;padding:20px;max-width:520px;width:100%;max-height:90vh;overflow:auto}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%) translateY(120px);background:var(--ink);color:var(--bg);padding:10px 12px 10px 18px;border-radius:999px;display:flex;gap:10px;align-items:center;transition:transform .25s;z-index:30;max-width:92vw}
+#toast.on{transform:translateX(-50%)}
+#toast button{background:var(--sun);color:var(--sunink);border:0;border-radius:999px;min-height:36px;padding:0 14px;font-weight:600}
+.fine{font-size:13px;color:var(--mute)}
+@media(max-width:600px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(2){border-radius:0 14px 0 0}.stat:nth-child(3),.stat:nth-child(4){border-radius:0}.refresh{align-items:flex-start}#status{text-align:left}.tk{grid-template-columns:78px minmax(0,1fr)}.stub b{font-size:24px}
+table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top">
+  <div class="row">
+    <div>
+      <h1>Concoursier</h1>
+      <p class="sub">Les jeux concours en cours, sans obligation d'achat, ton suivi et tes gains.</p>
+    </div>
+    <div class="refresh">
+      <button class="btn sun" id="refreshBtn" data-a="refresh">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>Actualiser</button>
+      <div id="status"></div>
+    </div>
+  </div>
+  <div class="stats" id="stats"></div>
+</header>
+<div class="navwrap"><nav class="tabs" id="tabs">
+  <a href="#jouer">Concours</a><a href="#jour">Aujourd'hui</a><a href="#gains">Mes gains</a><a href="#reglages">Profil et sources</a>
+</nav></div>
+<main id="view"></main>
+<div id="modal" role="dialog" aria-modal="true"><div class="box" id="mbox"></div></div>
+<div id="toast" role="status"><span id="tmsg"></span><button id="tundo" type="button">Annuler</button></div>
+
+<script>
+{
+const SEED_DATE = '2026-12-02';
+const BPM = 'https://bonsplansmania.fr/article/';
+const JCB = 'https://www.jeu-concours.biz/2026/12/';
+// Relevé du 2 décembre 2026 (BonsPlansMania, Jeu-Concours.biz). Lien = fiche de la source, qui renvoie au jeu officiel.
+const SEED = [
+ {t:"Calendrier de l'Avent 20 Minutes", org:'20 Minutes', prize:"Plus de 15 000 € de cadeaux, dont un robot tondeuse Mammotion LUBA mini", end:'2026-12-24', types:['quotidien'], achat:null, url:BPM+'concours-20-minutes-calendrier-avent-mammotion-2026', note:"Chaque case a sa propre date de clôture."},
+ {t:'Concours de Noël 4 PIEDS', org:'4 PIEDS', prize:'Une carte cadeau de 500 €', val:500, end:'2026-12-25', types:['tirage'], achat:false, url:BPM+'concours-4-pieds-noel-carte-cadeau-500-euros-2026', note:"Inscription à la newsletter requise."},
+ {t:'Jackpot de Noël Adopt', org:'Adopt', prize:'Cadeaux parfumés', end:'2026-12-24', types:[], achat:null, url:BPM+'concours-adopt-jackpot-noel-2026', note:'Majeurs, France métropolitaine et Corse.'},
+ {t:'Jeu Afflelou — roue éphémère', org:'Afflelou', prize:"Ticket d'Or (24 boîtes de lentilles) ou bon de 10 €", end:'2026-12-31', types:['instant'], achat:null, url:BPM+'concours-afflelou-roue-ephemere-2026', note:'Une participation par personne.'},
+ {t:"Calendrier de l'Avent Aix en Bus", org:'Aix en Bus', prize:'Cadeaux locaux à retirer à Aix-en-Provence', end:null, types:['quotidien','instant'], achat:null, url:BPM+'concours-aix-en-bus-calendrier-avent-2026'},
+ {t:'Jeu de la Tentation ALDI', org:'ALDI', prize:'Cartes cadeaux de 10 € et 30 €, 2 500 € de courses au tirage final', end:'2027-01-03', types:['tirage'], achat:false, url:BPM+'concours-aldi-jeu-tentation-noel-cartes-cadeaux-2026'},
+ {t:"Calendrier de l'Avent Allier Bourbonnais", org:'Allier Bourbonnais', prize:'Cadeaux locaux à retirer à Moulins', end:'2026-12-24', types:['quotidien'], achat:false, url:BPM+'concours-allier-bourbonnais-allen-calendrier-avent-2026', note:'Jeu ouvert de 8 h à 18 h.'},
+ {t:"Calendrier de l'Avent Alsa", org:'Alsa', prize:'Une surprise par jour (24 cases)', end:null, types:['quotidien'], achat:null, url:BPM+'concours-alsa-calendrier-avent-2026'},
+ {t:'Concours Ancel', org:'Ancel', prize:'3 cartes cadeaux de 100 € et 3 kits apéro', end:'2026-12-31', types:[], achat:false, url:BPM+'concours-ancel-cartes-cadeaux-kits-apero-decembre-2026', note:'Une participation par foyer.'},
+ {t:'Concours Aubert Noël', org:'Aubert', prize:'3 lots de 17 jouets', end:'2026-12-31', types:['tirage'], achat:null, url:BPM+'concours-aubert-noel-jouets-2026', note:'Limité à 15 000 participations.'},
+ {t:"Grand jeu de l'Avent Auchan", org:'Auchan', prize:'35 lots, dont une montre connectée', end:'2026-12-24', types:['quotidien'], achat:null, url:BPM+'concours-auchan-grand-jeu-avent-2026', note:'Compte Auchan.fr requis ; gagnants tirés parmi les 100 meilleurs scores.'},
+ {t:"Calendrier de l'Avent B&B HOTELS", org:'B&B HOTELS', prize:'25 nuits et un séjour de 7 nuits à Bastia', end:'2026-12-25', types:['instant','tirage'], achat:false, url:BPM+'concours-bb-hotels-calendrier-avent-bastia-2026'},
+ {t:"Calendrier de l'Avent Besson", org:'Besson Chaussures', prize:'37 lots, dont 4 friteuses sans huile Moulinex', end:null, types:['quotidien'], achat:false, url:BPM+'concours-besson-chaussures-calendrier-avent-2026'},
+ {t:"Calendrier de l'Avent Bioderma", org:'Bioderma', prize:'Routines, kits et offres', end:null, types:['quotidien'], achat:null, url:BPM+'concours-bioderma-calendrier-avent-2026', note:'Conditions à vérifier sur le site.'},
+ {t:"Calendrier de l'Avent B&M", org:'B&M', prize:'Jeux, jouets, cinéma, beauté, bon de 100 €', end:'2026-12-24', types:['quotidien','tirage'], achat:false, url:BPM+'concours-bm-calendrier-avent-2026', note:'Une participation par jour.'},
+ {t:'La Hotte de Noël Bonobo', org:'Bonobo', prize:'7 cartes cadeaux (500 € au total)', val:500, end:'2026-12-13', types:['tirage'], achat:null, url:BPM+'concours-bonobo-hotte-noel-cartes-cadeaux-2026', note:"Obligation d'achat pour le tirage non précisée."},
+ {t:"Calendrier de l'Avent Brico Cash", org:'Brico Cash', prize:'24 lots bricolage et jardin', end:'2026-12-24', types:['quotidien','instant'], achat:false, url:BPM+'concours-brico-cash-calendrier-avent-2026'},
+ {t:"Calendrier de l'Avent BUT", org:'BUT', prize:'Meubles, électroménager et bons de 5 €', end:'2026-12-24', types:['quotidien'], achat:false, url:BPM+'concours-but-calendrier-avent-2026', note:"Bons de 5 € utilisables dès 50 € d'achat."},
+ {t:"Calendrier de l'Avent BZB", org:'BZB', prize:'1 200 € de shopping, dont 12 cartes cadeaux de 100 €', end:'2026-12-24', types:['quotidien','instant','tirage'], achat:false, url:BPM+'concours-bzb-calendrier-avent-shopping-2026'},
+ {t:'Calendrier Carte Noire', org:'Carte Noire', prize:'Cartes cadeaux Amazon, Decathlon, Fnac Darty', end:'2026-12-24', types:['quotidien'], achat:null, url:BPM+'concours-carte-noire-gout-avent-2026', note:'Calendrier gratuit ; seul le tirage Fnac Darty demande un achat.'},
+ {t:"Calendrier de l'Avent Schär", org:'Schär', prize:'24 offres, avec Nocciolata', end:null, types:['quotidien'], achat:null, url:BPM+'calendrier-avent-schaer-2026'},
+ {t:'Jeu concours La Villageoise', org:'La Villageoise', prize:'Une lunchbox (7,50 €)', val:7.5, end:'2026-12-18', types:[], achat:false, url:BPM+'concours-la-villageoise-lunchbox-decembre-2026'},
+ {t:'Concours UCPA Jackpot Givré', org:'UCPA', prize:'3 séjours', end:'2026-12-22', types:[], achat:null, url:BPM+'concours-ucpa-jackpot-givre-sejours-decembre-2026'},
+ {t:'Concours Merinos', org:'Merinos', prize:'Couette Cocoon 4 saisons + 2 oreillers Douillet', val:215, end:'2026-12-31', types:[], achat:null, url:JCB+'02/concours-merinos-gagner-couette-cocoon-4-saisons-oreillers-douillet.html'},
+ {t:'Concours Epeda', org:'Epeda', prize:'2 oreillers Nuance + 1 couette hiver', val:439, end:'2026-12-31', types:[], achat:null, url:JCB+'02/concours-epeda-gagner-2-oreillers-nuance-couette-hiver.html'},
+ {t:'Concours Bultex', org:'Bultex', prize:'Couette tempérée 18-21 °C + 2 oreillers mémo 3 en 1', val:264, end:'2026-12-31', types:[], achat:null, url:JCB+'02/concours-bultex-gagner-couette-temperee-oreillers-memo-3-1.html'},
+ {t:'Concours Mastercard', org:'Mastercard', prize:'556 cartes Airbnb de 150 € et 20 de 1 200 €', val:1200, end:'2026-12-31', types:[], achat:null, url:JCB+'01/concours-mastercard-gagner-carte-cadeau-airbnb-1200-euros.html'}
+];
+const DEFAULT_SRC = [{name:'BonsPlansMania',url:'https://bonsplansmania.fr/categorie/concours'},{name:'Jeu-Concours.biz',url:'https://www.jeu-concours.biz/'}];
+const TYPE_L = {quotidien:'Quotidien', instant:'Instant gagnant', tirage:'Tirage au sort'};
+const K = 'concoursier.v1';
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad = n => String(n).padStart(2,'0');
+const today = () => { const d = new Date(); return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()); };
+const hid = s => { let h = 5381; for (const c of s) h = (h*33 ^ c.charCodeAt(0)) >>> 0; return 'c'+h.toString(36); };
+const norm = s => String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const safeUrl = u => /^https:\/\//.test(u||'') ? u : '#';
+const eur = n => (+n||0).toLocaleString('fr-FR',{style:'currency',currency:'EUR',maximumFractionDigits:n%1?2:0});
+const fdate = d => d ? new Date(d+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'short'}) : '';
+const dLeft = end => end ? Math.round((new Date(end+'T00:00:00') - new Date(today()+'T00:00:00'))/864e5) : null;
+
+let S;
+function fresh(){ return {v:1, items:{}, u:{}, gains:[], days:{}, profile:{}, sources:[], last:null, f:{chip:'tous', sort:'fin', q:''}}; }
+function load(){
+  try { S = JSON.parse(localStorage.getItem(K)); } catch(e) { S = null; }
+  if (!S || S.v !== 1) S = fresh();
+  seed();
+  for (const [id, it] of Object.entries(S.items)) if (it.achat === true) delete S.items[id]; // concours avec achat requis exclus
+}
+function seed(){
+  for (const it of SEED){ const id = hid(it.url); if (!S.items[id]) S.items[id] = {...it, id, src: it.url.includes('bonsplansmania') ? 'BonsPlansMania' : 'Jeu-Concours.biz', first: SEED_DATE, seed: true}; }
+}
+function save(){ try { localStorage.setItem(K, JSON.stringify(S)); } catch(e) {} }
+let undoSnap = null, tTimer;
+function toast(msg, canUndo){
+  $('#tmsg').textContent = msg; $('#tundo').style.display = canUndo ? '' : 'none';
+  $('#toast').classList.add('on'); clearTimeout(tTimer); tTimer = setTimeout(() => $('#toast').classList.remove('on'), 4500);
+}
+function snap(){ undoSnap = JSON.stringify(S); }
+$('#tundo').addEventListener('click', () => { if (undoSnap){ S = JSON.parse(undoSnap); undoSnap = null; save(); render(); } $('#toast').classList.remove('on'); });
+
+const U = id => S.u[id] || (S.u[id] = {});
+const isDaily = it => (it.types||[]).includes('quotidien');
+const ended = it => it.end && dLeft(it.end) < 0;
+const doneNow = it => { const u = S.u[it.id]; return !!(u && u.last && (isDaily(it) ? u.last === today() : true)); };
+const active = () => Object.values(S.items).filter(it => !ended(it) && !(S.u[it.id]||{}).hid);
+
+function stats(){
+  const a = active(), d = a.filter(isDaily);
+  const left = d.filter(it => !doneNow(it)).length;
+  const soon = a.filter(it => it.end && dLeft(it.end) <= 3 && !doneNow(it)).length;
+  const won = S.gains.reduce((s,g) => s + (+g.val||0), 0);
+  $('#stats').innerHTML = [[a.length,'concours en cours'],[left+' / '+d.length,'quotidiens à jouer'],[soon,'finissent sous 3 jours'],[eur(won),'gagnés au total']]
+    .map(([b,s]) => `<div class="stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+}
+
+const STAR = '<svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8 6.6 19.7l1.1-6.1L3.2 9.4l6.1-.8z"/></svg>';
+function card(it){
+  const u = S.u[it.id] || {}, dl = dLeft(it.end), done = doneNow(it), daily = isDaily(it);
+  const cls = ['tk', it.end == null ? 'none' : (dl <= 3 ? 'urg' : ''), done ? 'done' : ''].join(' ');
+  const stub = it.end == null ? '<b>—</b><small>fin non précisée</small>'
+    : ended(it) ? `<b>Fini</b><small>${esc(fdate(it.end))}</small>`
+    : dl === 0 ? '<b>J-0</b><small>dernier jour</small>' : `<b>J-${dl}</b><small>jusqu'au ${esc(fdate(it.end))}</small>`;
+  const isNew = !it.seed && it.first && (Date.now() - new Date(it.first)) < 2*864e5;
+  const tags = [isNew ? '<span class="tag new">Nouveau</span>' : '', ...(it.types||[]).map(t => `<span class="tag">${esc(TYPE_L[t]||t)}</span>`),
+    it.achat === false ? '<span class="tag ok">Sans achat</span>' : '',
+    u.won ? '<span class="tag ok">Gagné</span>' : ''].join('');
+  const stamp = done ? `<span class="stamp">${daily ? 'JOUÉ AUJOURD’HUI' : 'PARTICIPÉ'}</span>` : '';
+  return `<article class="${cls}">${stamp}<div class="stub">${stub}</div><div class="tbody">
+    <div class="org"><span>${esc(it.org || 'Organisateur non précisé')}</span><span>${esc(it.src||'')}</span></div>
+    <h3>${esc(it.t)}</h3>${it.prize ? `<p class="prize">${esc(it.prize)}</p>` : ''}
+    <div class="tags">${tags}</div>${it.note ? `<p class="note">${esc(it.note)}</p>` : ''}
+    ${!daily && u.last ? `<p class="note">Participé le ${esc(fdate(u.last))}${u.n>1?' · '+u.n+' fois':''}</p>` : ''}
+    <div class="acts">
+      ${done ? `<button class="btn ghost" data-a="ungo" data-id="${it.id}">Annuler la participation</button>`
+             : `<a class="btn red" href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener" data-a="go" data-id="${it.id}">Participer</a>`}
+      <button class="btn ico ${u.fav?'fav':''}" data-a="fav" data-id="${it.id}" aria-label="${u.fav?'Retirer des favoris':'Ajouter aux favoris'}" aria-pressed="${!!u.fav}">${STAR}</button>
+      <button class="btn" data-a="win" data-id="${it.id}">Gagné</button>
+      <button class="btn ghost ico" data-a="hide" data-id="${it.id}" aria-label="Masquer ce concours" title="Masquer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 3l18 18M10.6 6.1A9.8 9.8 0 0 1 12 6c5 0 9 6 9 6a17 17 0 0 1-2.6 3.2M6.6 6.6C4.3 8.1 3 12 3 12s4 6 9 6c1.6 0 3-.4 4.3-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></button>
+    </div></div></article>`;
+}
+
+const CHIPS = [['tous','Tous'],['quotidien','Quotidiens'],['instant','Instants gagnants'],['tirage','Tirages au sort'],['sansachat','Sans achat'],['fav','Favoris'],['bientot','Finissent sous 7 j'],['afaire','Pas encore joué'],['termines','Terminés'],['masques','Masqués']];
+function viewList(){
+  const f = S.f; const q = norm(f.q);
+  let arr = Object.values(S.items).filter(it => {
+    const u = S.u[it.id] || {};
+    if (f.chip === 'masques') return !!u.hid;
+    if (u.hid) return false;
+    if (f.chip === 'termines') return ended(it);
+    if (ended(it)) return false;
+    switch (f.chip){
+      case 'quotidien': case 'instant': case 'tirage': return (it.types||[]).includes(f.chip);
+      case 'sansachat': return it.achat === false;
+      case 'fav': return !!u.fav;
+      case 'bientot': return it.end && dLeft(it.end) <= 7;
+      case 'afaire': return !doneNow(it);
+    } return true;
+  });
+  if (q) arr = arr.filter(it => norm([it.t,it.org,it.prize,it.note,it.src].join(' ')).includes(q));
+  const far = it => it.end ? dLeft(it.end) : 9999;
+  const cmp = {fin:(a,b) => far(a)-far(b), new:(a,b) => String(b.first).localeCompare(String(a.first)) || far(a)-far(b), val:(a,b) => (b.val||-1)-(a.val||-1) || far(a)-far(b)}[f.sort];
+  arr.sort((a,b) => (doneNow(a)-doneNow(b)) || cmp(a,b));
+  return `<div class="bar"><input type="search" id="q" placeholder="Rechercher une marque, un lot…" value="${esc(f.q)}" aria-label="Rechercher">
+    <select id="sort" aria-label="Trier"><option value="fin">Fin la plus proche</option><option value="new">Plus récents</option><option value="val">Valeur du lot</option></select>
+    <button class="btn" data-a="add">Ajouter un concours</button></div>
+    <div class="chips" role="toolbar" aria-label="Filtres">${CHIPS.map(([k,l]) => `<button class="chip" data-a="chip" data-k="${k}" aria-pressed="${f.chip===k}">${l}</button>`).join('')}</div>
+    <p class="fine" id="count">${arr.length} concours affichés</p>
+    ${arr.length ? `<div class="grid">${arr.map(card).join('')}</div>` : '<div class="empty">Aucun concours ne correspond. Change de filtre ou actualise la liste.</div>'}`;
+}
+
+function streak(){ let n = 0; const d = new Date(); if (!S.days[today()]) d.setDate(d.getDate()-1);
+  for (;;){ const k = d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()); if (!S.days[k]) break; n++; d.setDate(d.getDate()-1); } return n; }
+function viewDaily(){
+  const d = active().filter(isDaily).sort((a,b) => (doneNow(a)-doneNow(b)) || ((a.end?dLeft(a.end):999)-(b.end?dLeft(b.end):999)));
+  const done = d.filter(doneNow).length, pct = d.length ? Math.round(done/d.length*100) : 0, st = streak();
+  return `<h2>Ta tournée du jour</h2><p class="lead">Les jeux à participation quotidienne. Coche au fur et à mesure ; la liste repart à zéro demain.</p>
+    <div class="bar"><span class="big num">${done}<span style="font-size:.5em;color:var(--mute)"> / ${d.length}</span></span>
+    <span style="flex:1"></span><span class="fine">Série en cours : <b>${st} jour${st>1?'s':''}</b> d'affilée</span></div>
+    <div class="prog" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div>
+    ${d.length ? `<div class="daily">${d.map(it => { const on = doneNow(it); return `<div class="drow">
+      <button class="check" data-a="${on?'ungo':'tick'}" data-id="${it.id}" aria-pressed="${on}" aria-label="${on?'Marquer non joué':'Marquer joué'}">${on?'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>':''}</button>
+      <div><h3>${esc(it.t)}</h3><p>${esc(it.prize||'')}${it.end ? ' · jusqu’au '+esc(fdate(it.end)) : ''}</p></div>
+      <a class="btn red" href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener" data-a="go" data-id="${it.id}">Jouer</a></div>`; }).join('')}</div>`
+    : '<div class="empty">Aucun jeu quotidien en cours.</div>'}`;
+}
+
+function viewGains(){
+  const g = [...S.gains].sort((a,b) => String(b.date).localeCompare(String(a.date)));
+  const tot = g.reduce((s,x) => s + (+x.val||0), 0);
+  const parts = Object.values(S.u).reduce((s,u) => s + (u.n||0), 0);
+  return `<h2>Mes gains</h2><p class="lead">${g.length} lot${g.length>1?'s':''} pour ${parts} participation${parts>1?'s':''} enregistrée${parts>1?'s':''}.</p>
+    <div class="bar"><span class="big num">${esc(eur(tot))}</span><span style="flex:1"></span><button class="btn" data-a="win">Ajouter un gain</button></div>
+    ${g.length ? `<table class="stack"><thead><tr><th>Date</th><th>Concours</th><th>Lot</th><th class="n">Valeur</th><th></th></tr></thead><tbody>
+    ${g.map(x => `<tr><td>${esc(fdate(x.date))}</td><td>${esc(x.t)}</td><td>${esc(x.lot)}</td><td class="n">${esc(eur(x.val))}</td><td class="n"><button class="btn ghost" data-a="delgain" data-g="${esc(x.gid)}">Supprimer</button></td></tr>`).join('')}
+    </tbody></table>` : '<div class="empty">Pas encore de gain enregistré. Le bouton « Gagné » d’un ticket l’ajoute ici.</div>'}`;
+}
+
+const PF = [['prenom','Prénom'],['nom','Nom'],['email','E-mail'],['tel','Téléphone'],['adresse','Adresse'],['cp','Code postal'],['ville','Ville'],['naissance','Date de naissance']];
+function viewSettings(){
+  const p = S.profile;
+  return `<div class="panel"><h2>Profil express</h2><p class="lead">Tes coordonnées prêtes à copier dans les formulaires. Elles restent dans ce navigateur.</p>
+    <div class="form">${PF.map(([k,l]) => `<div class="pf"><label>${l}<input data-pf="${k}" value="${esc(p[k]||'')}" autocomplete="${{prenom:'given-name',nom:'family-name',email:'email',tel:'tel',adresse:'street-address',cp:'postal-code',ville:'address-level2',naissance:'bday'}[k]}"></label><button class="btn" data-a="copy" data-k="${k}">Copier</button></div>`).join('')}</div></div>
+  <div class="panel"><h2>Sources</h2><p class="lead">Sur GitHub Pages, une GitHub Action lit ces sites trois fois par jour et publie <code>concours.json</code>, que l'appli charge à l'ouverture. Sur Netlify, « Actualiser » interroge la fonction <code>/api/concours</code> en direct.</p>
+    <ul class="srcs">${DEFAULT_SRC.map(s => `<li><b>${esc(s.name)}</b> — <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url)}</a> <span class="fine">(par défaut)</span></li>`).join('')}
+    ${S.sources.map((s,i) => `<li><b>${esc(s.name)}</b> — ${esc(s.url)} <span class="fine">(${s.type==='html'?'page, motif '+esc(s.match):'flux RSS'})</span> <button class="btn ghost" data-a="delsrc" data-i="${i}">Retirer</button></li>`).join('')}</ul>
+    <form id="srcForm" class="form" style="margin-top:12px"><label>Nom<input name="name" required placeholder="Mon site de concours"></label>
+      <label>Adresse (https)<input name="url" type="url" required pattern="https://.*" placeholder="https://exemple.fr/feed"></label>
+      <label>Type<select name="type"><option value="rss">Flux RSS / Atom</option><option value="html">Page web</option></select></label>
+      <label>Motif des liens (page web)<input name="match" placeholder="/concours/"></label>
+      <div style="align-self:end"><button class="btn sun" type="submit">Ajouter la source</button></div></form>
+    <p class="fine" style="margin-top:12px">GitHub Pages : les sources perso sont lues par l'Action depuis le fichier <code>sources.json</code> du dépôt. Copie la liste et colle-la dans ce fichier.</p>
+    <button class="btn" data-a="srcjson">Copier pour sources.json</button></div>
+  <div class="panel"><h2>Sauvegarde</h2><p class="lead">Copie tes données (participations, gains, profil) pour les transférer sur un autre appareil, puis colle-les ici pour les importer.</p>
+    <textarea id="io" rows="4" placeholder="Colle ici une sauvegarde…"></textarea>
+    <div class="acts"><button class="btn" data-a="export">Copier ma sauvegarde</button><button class="btn" data-a="import">Importer</button><button class="btn ghost" data-a="reset">Tout effacer</button></div></div>`;
+}
+
+const VIEWS = {jouer:viewList, jour:viewDaily, gains:viewGains, reglages:viewSettings};
+function route(){ const h = location.hash.slice(1); return VIEWS[h] ? h : 'jouer'; }
+function render(){
+  stats(); const r = route();
+  for (const a of document.querySelectorAll('#tabs a')) a.getAttribute('href') === '#'+r ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current');
+  const focusQ = document.activeElement && document.activeElement.id === 'q';
+  $('#view').innerHTML = VIEWS[r]();
+  const so = $('#sort'); if (so) so.value = S.f.sort;
+  const q = $('#q'); if (focusQ && q){ q.focus(); q.setSelectionRange(q.value.length, q.value.length); }
+  status();
+}
+function status(msg){
+  if (msg){ $('#status').textContent = msg; return; }
+  $('#status').textContent = S.last ? 'Liste mise à jour le ' + new Date(S.last).toLocaleString('fr-FR',{dateStyle:'short',timeStyle:'short'}) + (S.via ? ' (' + S.via + ')' : '') : 'Liste relevée le 2 déc. 2026 · Actualiser pour la mettre à jour';
+}
+
+function participate(id){
+  const u = U(id), t = today();
+  if (u.last === t && isDaily(S.items[id])) return;
+  u.prev = u.last || null; u.last = t; u.n = (u.n||0) + 1; S.days[t] = (S.days[t]||0) + 1; save();
+}
+function unparticipate(id){
+  const u = U(id), t = today(); if (!u.last) return;
+  if (u.last === t) S.days[t] = Math.max(0, (S.days[t]||1) - 1);
+  u.last = u.prev || null; u.prev = null; u.n = Math.max(0, (u.n||1) - 1); save();
+}
+
+function modal(html, onSubmit){
+  $('#mbox').innerHTML = html; $('#modal').classList.add('on');
+  const f = $('#mbox form'); const first = $('#mbox input'); if (first) first.focus();
+  f.addEventListener('submit', e => { e.preventDefault(); onSubmit(new FormData(f)); closeModal(); });
+}
+function closeModal(){ $('#modal').classList.remove('on'); $('#mbox').innerHTML = ''; }
+$('#modal').addEventListener('click', e => { if (e.target.id === 'modal' || e.target.dataset.a === 'close') closeModal(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+function winModal(id){
+  const it = id ? S.items[id] : null;
+  modal(`<form><h2>Bravo !</h2><p class="lead">${it ? esc(it.t) : 'Enregistre un lot gagné.'}</p><div class="form">
+    ${it ? '' : '<label>Concours<input name="t" required></label>'}
+    <label>Lot reçu<input name="lot" required value="${esc(it ? it.prize||'' : '')}"></label>
+    <label>Valeur (€)<input name="val" type="number" min="0" step="0.01" inputmode="decimal" value="${esc(it && it.val || '')}"></label>
+    <label>Date<input name="date" type="date" value="${today()}"></label></div>
+    <div class="acts" style="margin-top:14px"><button class="btn sun" type="submit">Enregistrer le gain</button><button class="btn ghost" type="button" data-a="close">Fermer</button></div></form>`,
+  fd => { snap(); S.gains.push({gid: 'g'+Date.now().toString(36), id: id||null, t: it ? it.t : fd.get('t'), lot: fd.get('lot'), val: +fd.get('val')||0, date: fd.get('date')||today()});
+    if (id) U(id).won = true; save(); render(); toast('Gain enregistré', true); });
+}
+function addModal(){
+  modal(`<form><h2>Ajouter un concours</h2><div class="form">
+    <label>Titre<input name="t" required></label><label>Organisateur<input name="org"></label>
+    <label>Lot<input name="prize"></label><label>Lien (https)<input name="url" type="url" pattern="https://.*" required></label>
+    <label>Date de fin<input name="end" type="date"></label><label>Valeur (€)<input name="val" type="number" min="0" step="0.01"></label>
+    <label class="inline"><input type="checkbox" name="quotidien"> Quotidien</label><label class="inline"><input type="checkbox" name="instant"> Instant gagnant</label>
+    <label class="inline"><input type="checkbox" name="tirage"> Tirage au sort</label><label class="inline"><input type="checkbox" name="sansachat"> Sans obligation d'achat</label></div>
+    <div class="acts" style="margin-top:14px"><button class="btn sun" type="submit">Ajouter</button><button class="btn ghost" type="button" data-a="close">Fermer</button></div></form>`,
+  fd => { const url = fd.get('url'); const id = hid(url);
+    S.items[id] = {id, t: fd.get('t'), org: fd.get('org')||null, prize: fd.get('prize')||null, url, end: fd.get('end')||null, val: +fd.get('val')||null,
+      types: ['quotidien','instant','tirage'].filter(k => fd.get(k)), achat: fd.get('sansachat') ? false : null, src: 'Ajout perso', first: new Date().toISOString()};
+    save(); render(); toast('Concours ajouté'); });
+}
+
+// 1) concours.json publié par la GitHub Action (GitHub Pages)  2) fonction Netlify /api/concours
+async function getData(){
+  const tries = [
+    {via:'GitHub', ep:'concours.json?t=' + Date.now(), opt:{cache:'no-store'}},
+    {via:'Netlify', ep:'/api/concours', opt:{method:'POST', headers:{'content-type':'application/json'}, body: JSON.stringify({sources: S.sources})}}
+  ];
+  for (const t of tries){
+    try {
+      const ac = new AbortController(); const tm = setTimeout(() => ac.abort(), 25000);
+      const r = await fetch(t.ep, {...t.opt, signal: ac.signal}); clearTimeout(tm);
+      if (!r.ok) continue;
+      const d = await r.json();
+      if (d && Array.isArray(d.items)) return {...d, via: t.via};
+    } catch(e) {}
+  }
+  return null;
+}
+async function refresh(silent){
+  const b = $('#refreshBtn'); b.disabled = true; if (!silent) status('Récupération des concours en cours…');
+  const data = await getData();
+  b.disabled = false;
+  if (!data){ if (!silent) status('Récupération indisponible ici (elle passe par GitHub Pages ou Netlify). Liste embarquée du 2 déc. 2026 affichée.'); return; }
+  let added = 0, upd = 0; const now = new Date().toISOString();
+  for (const x of data.items){
+    if (!x || !/^https:\/\//.test(x.url||'') || x.achat === true) continue; // achat requis : exclu
+    const id = hid(x.url), cur = S.items[id];
+    const clean = {t: String(x.title||'').slice(0,160), org: x.org ? String(x.org).slice(0,60) : null, prize: x.prize ? String(x.prize).slice(0,160) : null,
+      end: /^\d{4}-\d{2}-\d{2}$/.test(x.end||'') ? x.end : null, types: (Array.isArray(x.types) ? x.types : []).filter(t => TYPE_L[t]),
+      achat: typeof x.achat === 'boolean' ? x.achat : null, src: String(x.src||'').slice(0,40), url: x.url};
+    if (!cur){ S.items[id] = {...clean, id, first: /^\d{4}-\d{2}-\d{2}T/.test(x.first||'') ? x.first : now}; added++; }
+    else { for (const k of ['org','prize','end']) if (!cur[k] && clean[k]) { cur[k] = clean[k]; upd++; }
+      cur.types = [...new Set([...(cur.types||[]), ...clean.types])]; if (cur.achat == null) cur.achat = clean.achat; }
+  }
+  S.last = data.updatedAt || data.fetchedAt || now; S.via = data.via; save(); render();
+  const err = (data.errors||[]).length ? ' · ' + data.errors.length + ' source(s) en échec' : '';
+  if (!silent || added) status(`${added} nouveau${added>1?'x':''} concours, ${upd} fiche${upd>1?'s':''} complétée${upd>1?'s':''}${err}`);
+}
+
+async function copy(text, okMsg){
+  try { await navigator.clipboard.writeText(text); toast(okMsg); }
+  catch(e) { toast('Copie refusée par le navigateur'); }
+}
+
+document.addEventListener('click', e => {
+  const el = e.target.closest('[data-a]'); if (!el) return;
+  const a = el.dataset.a, id = el.dataset.id;
+  switch (a){
+    case 'refresh': refresh(); break;
+    case 'go': participate(id); setTimeout(render, 50); break;
+    case 'tick': participate(id); render(); break;
+    case 'ungo': unparticipate(id); render(); break;
+    case 'fav': U(id).fav = !U(id).fav; save(); render(); break;
+    case 'hide': snap(); U(id).hid = !U(id).hid; save(); render(); toast(U(id).hid ? 'Concours masqué' : 'Concours réaffiché', true); break;
+    case 'win': winModal(id); break;
+    case 'add': addModal(); break;
+    case 'chip': S.f.chip = el.dataset.k; save(); render(); break;
+    case 'delgain': snap(); S.gains = S.gains.filter(g => g.gid !== el.dataset.g); save(); render(); toast('Gain supprimé', true); break;
+    case 'delsrc': snap(); S.sources.splice(+el.dataset.i, 1); save(); render(); toast('Source retirée', true); break;
+    case 'copy': { const v = S.profile[el.dataset.k]; if (v) copy(v, 'Copié : ' + v); else toast('Champ vide'); break; }
+    case 'srcjson': copy(JSON.stringify(S.sources, null, 2), 'Liste copiée pour sources.json'); break;
+    case 'export': { const {items, ...rest} = S; copy(JSON.stringify({...rest, items: Object.fromEntries(Object.entries(items).filter(([,v]) => !v.seed))}), 'Sauvegarde copiée'); break; }
+    case 'import': { try { const d = JSON.parse($('#io').value); if (d.v !== 1) throw 0; snap(); S = {...fresh(), ...d, items: {...S.items, ...(d.items||{})}}; save(); render(); toast('Données importées', true); } catch(err) { toast('Sauvegarde illisible'); } break; }
+    case 'reset': if (el.dataset.sure){ snap(); S = fresh(); seed(); save(); render(); toast('Tout est effacé', true); } else { el.dataset.sure = 1; el.textContent = 'Confirmer l’effacement'; } break;
+  }
+});
+document.addEventListener('input', e => {
+  if (e.target.id === 'q'){ S.f.q = e.target.value; save(); clearTimeout(window.__qt); window.__qt = setTimeout(render, 160); }
+  if (e.target.dataset.pf){ S.profile[e.target.dataset.pf] = e.target.value; save(); }
+});
+document.addEventListener('change', e => { if (e.target.id === 'sort'){ S.f.sort = e.target.value; save(); render(); } });
+document.addEventListener('submit', e => {
+  if (e.target.id !== 'srcForm') return; e.preventDefault();
+  const fd = new FormData(e.target); const url = String(fd.get('url')||'');
+  if (!/^https:\/\//.test(url)) { toast('Adresse en https obligatoire'); return; }
+  S.sources.push({name: String(fd.get('name')).slice(0,40), url, type: fd.get('type'), match: String(fd.get('match')||'.').slice(0,120)}); save(); render(); toast('Source ajoutée');
+});
+window.addEventListener('hashchange', () => { render(); window.scrollTo(0,0); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden) render(); });
+
+load(); render();
+refresh(true);
+}
+</script>
+</body>
+</html>
