@@ -1,0 +1,427 @@
+{
+ "updatedAt": "2026-12-02T12:25:05.474Z",
+ "count": 28,
+ "sources": [
+  "BonsPlansMania",
+  "BonsPlansMania p2",
+  "Jeu-Concours.biz"
+ ],
+ "errors": [],
+ "items": [
+  {
+   "title": "Calendrier AvivA 2026 : électroménager et cuisine équipée jusqu’à 2 499 € à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-aviva-calendrier-avent-2026",
+   "desc": "Du 1er au 24 décembre, participez au calendrier AvivA : 23 lots quotidiens et une cuisine équipée jusqu’à 2 499 €, hors pose et livraison. Gratuit, sans achat.",
+   "src": "BonsPlansMania",
+   "org": "aviva calendrier avent",
+   "prize": "Du 1er au 24 décembre, participez au calendrier AvivA : 23 lots quotidiens et une cuisine équipée jusqu’à 2 499 €, hors pose et livraison. G",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Beauval 2026 : 24 lots à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-beauval-calendrier-avent-2026",
+   "desc": "Beauval propose 24 lots jusqu’au 24 décembre : entrées, ZooPass, séjour et activités. Jeu gratuit pour les adultes en France métropolitaine.",
+   "src": "BonsPlansMania",
+   "org": "beauval calendrier avent",
+   "prize": "Beauval propose 24 lots jusqu’au 24 décembre : entrées, ZooPass, séjour et activités. Jeu gratuit pour les adultes en France métropolitaine.",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Jeu de Noël Blackstore 2026 : places de concert, cartes cadeaux et mode à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-blackstore-noel-2026",
+   "desc": "Blackstore propose un jeu gratuit jusqu’au 24 décembre à 23 h 59 : 79 lots principaux et un bon de consolation sous condition d’achat. Une seule participation.",
+   "src": "BonsPlansMania",
+   "org": "blackstore noel",
+   "prize": "Blackstore propose un jeu gratuit jusqu’au 24 décembre à 23 h 59 : 79 lots principaux et un bon de consolation sous condition d’achat. Une s",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Calendrier Celini 2026 : surprises quotidiennes et concours ghd annoncé le 24 décembre",
+   "url": "https://bonsplansmania.fr/article/concours-celini-calendrier-avent-2026",
+   "desc": "Celini ouvre une case chaque jour à 10 h jusqu’au 24 décembre. Le calendrier mélange offres et surprises, avec un grand concours ghd annoncé le dernier jour.",
+   "src": "BonsPlansMania",
+   "org": "celini calendrier avent",
+   "prize": "Celini ouvre une case chaque jour à 10 h jusqu’au 24 décembre. Le calendrier mélange offres et surprises, avec un grand concours ghd annoncé",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Concours Cuisineandcie : jusqu’à 4 000 € de meubles de cuisine, sous conditions d’achat",
+   "url": "https://bonsplansmania.fr/article/concours-cuisineandcie-noel-2026",
+   "desc": "Participez gratuitement jusqu’au 31 décembre 2026. Le gagnant devra acheter les packs cuisson et sanitaire, ainsi qu’un appareil, pour recevoir les meubles.",
+   "src": "BonsPlansMania",
+   "org": "cuisineandcie noel",
+   "prize": "Participez gratuitement jusqu’au 31 décembre 2026. Le gagnant devra acheter les packs cuisson et sanitaire, ainsi qu’un appareil, pour recev",
+   "end": "2026-12-31",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Énergie Fruit 2026 : cadeaux et surprises jusqu’au 24 décembre",
+   "url": "https://bonsplansmania.fr/article/concours-energie-fruit-calendrier-avent-2026",
+   "desc": "Le calendrier Énergie Fruit ouvre une case chaque jour du 1er au 24 décembre : cadeaux, réductions et livraison offerte. Modalités du concours à vérifier.",
+   "src": "BonsPlansMania",
+   "org": "energie fruit calendrier avent",
+   "prize": "Le calendrier Énergie Fruit ouvre une case chaque jour du 1er au 24 décembre : cadeaux, réductions et livraison offerte. Modalités du concou",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Fleurus Presse 2026 : une surprise à gagner chaque jour",
+   "url": "https://bonsplansmania.fr/article/concours-fleurus-presse-calendrier-avent-2026",
+   "desc": "Fleurus Presse propose une participation par jour du 1er au 25 décembre 2026. Le 2 décembre, un bon d’achat de 30 € est annoncé. Tirage avant le 31 janvier 2027.",
+   "src": "BonsPlansMania",
+   "org": "fleurus presse calendrier avent",
+   "prize": "Fleurus Presse propose une participation par jour du 1er au 25 décembre 2026. Le 2 décembre, un bon d’achat de 30 € est annoncé. Tirage avan",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Gigamic 2026 : des jeux à gagner chaque jour",
+   "url": "https://bonsplansmania.fr/article/concours-gigamic-calendrier-avent-2026",
+   "desc": "Gigamic propose d’ouvrir une case chaque jour pour tenter de gagner des jeux. Formulaire d’inscription accessible, conditions détaillées non confirmées.",
+   "src": "BonsPlansMania",
+   "org": "gigamic calendrier avent",
+   "prize": "Gigamic propose d’ouvrir une case chaque jour pour tenter de gagner des jeux. Formulaire d’inscription accessible, conditions détaillées non",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Calendrier Groupe Chopard 2026 : 24 lots, séjours et vélo à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-groupe-chopard-calendrier-avent-2026",
+   "desc": "Jusqu’au 24 décembre à 23 h 59, le Groupe Chopard propose un jeu gratuit en France : 24 lots au tirage final et coupons Wonderbox en instants gagnants.",
+   "src": "BonsPlansMania",
+   "org": "groupe chopard calendrier avent",
+   "prize": "Jusqu’au 24 décembre à 23 h 59, le Groupe Chopard propose un jeu gratuit en France : 24 lots au tirage final et coupons Wonderbox en instant",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien",
+    "instant"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Noël Magnard 2026 : dix tote bags mystères à gagner pour les enseignants",
+   "url": "https://bonsplansmania.fr/article/concours-magnard-tote-bag-mystere-noel-2026",
+   "desc": "Enseignants inscrits sur Magnard, participez jusqu’au 14 décembre à 23 h 59 pour tenter de gagner un tote bag mystère. Dix gagnants, sans achat.",
+   "src": "BonsPlansMania",
+   "org": "magnard tote bag mystere noel",
+   "prize": "Enseignants inscrits sur Magnard, participez jusqu’au 14 décembre à 23 h 59 pour tenter de gagner un tote bag mystère. Dix gagnants, sans ac",
+   "end": "2026-12-14",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Concours Pixmania de Noël 2026 : un iPhone Duo 256 Go à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-pixmania-iphone-duo-decembre-2026",
+   "desc": "Pixmania annonce un iPhone Duo à gagner jusqu’au 23 décembre à 14 h. Participation gratuite, un gagnant et appareil déballé pour une vidéo.",
+   "src": "BonsPlansMania",
+   "org": "pixmania iphone duo decembre",
+   "prize": "jusqu’au 23 décembre à 14 h",
+   "end": "2026-12-23",
+   "types": [
+    "quotidien"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Roue de Noël Okoo 2026 : des cadeaux avec Bluey, Peppa Pig et Simon",
+   "url": "https://bonsplansmania.fr/article/concours-roue-noel-okoo-2026",
+   "desc": "France TV & Vous annonce des cadeaux quotidiens avec les héros Okoo. Connexion à l’offre de fidélité nécessaire, conditions détaillées à vérifier.",
+   "src": "BonsPlansMania",
+   "org": "roue noel okoo",
+   "prize": "France TV & Vous annonce des cadeaux quotidiens avec les héros Okoo. Connexion à l’offre de fidélité nécessaire, conditions détaillées à vér",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Showroomprivé 2026 : 24 jours de surprises à découvrir",
+   "url": "https://bonsplansmania.fr/article/concours-showroomprive-calendrier-avent-2026",
+   "desc": "Showroomprivé propose un calendrier du 1er au 24 décembre. Découvrez la case du jour et vérifiez les conditions des jeux avant de participer.",
+   "src": "BonsPlansMania",
+   "org": "showroomprive calendrier avent",
+   "prize": "Showroomprivé propose un calendrier du 1er au 24 décembre. Découvrez la case du jour et vérifiez les conditions des jeux avant de participer",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Jeu de Noël Simone Pérèle 2026 : des cartes cadeaux jusqu’à 600 € à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-simone-perele-noel-2026",
+   "desc": "Simone Pérèle annonce son jeu gratuit du 1er au 24 décembre 2026, avec des cartes cadeaux de 150 à 600 €. Une seule participation et dates du règlement à vérifier.",
+   "src": "BonsPlansMania",
+   "org": "simone perele noel",
+   "prize": "Simone Pérèle annonce son jeu gratuit du 1er au 24 décembre 2026, avec des cartes cadeaux de 150 à 600 €. Une seule participation et dates d",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Universal Music 2026 : concerts, vinyles et iPhone 16 à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-universal-music-calendrier-avent-2026",
+   "desc": "Universal Music ouvre une nouvelle case tous les deux jours : places de concert, vinyles, merchandising et iPhone 16 annoncés. Conditions à vérifier.",
+   "src": "BonsPlansMania",
+   "org": "universal music calendrier avent",
+   "prize": "Universal Music ouvre une nouvelle case tous les deux jours : places de concert, vinyles, merchandising et iPhone 16 annoncés. Conditions à ",
+   "end": "2026-12-31",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Schär : des offres quotidiennes à découvrir",
+   "url": "https://bonsplansmania.fr/article/calendrier-avent-schaer-2026",
+   "desc": "Schär annonce 24 offres et des chances quotidiennes de gagner en partenariat avec Nocciolata. Les modalités complètes du jeu restent à vérifier.",
+   "src": "BonsPlansMania",
+   "org": "avent schaer",
+   "prize": "Schär annonce 24 offres et des chances quotidiennes de gagner en partenariat avec Nocciolata. Les modalités complètes du jeu restent à vérif",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Calendrier de l’Avent 20 Minutes 2026 : 24 cases et plus de 15 000 € de cadeaux",
+   "url": "https://bonsplansmania.fr/article/concours-20-minutes-calendrier-avent-mammotion-2026",
+   "desc": "Du 1er au 24 décembre, découvrez les concours quotidiens de 20 Minutes : high-tech, sorties, sport et autres cadeaux. Chaque case possède sa propre clôture.",
+   "src": "BonsPlansMania",
+   "org": "20 minutes calendrier avent mammotion",
+   "prize": "Du 1er au 24 décembre, découvrez les concours quotidiens de 20 Minutes : high-tech, sorties, sport et autres cadeaux. Chaque case possède sa",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Concours de Noël 4 PIEDS 2026 : une carte cadeau de 500 € à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-4-pieds-noel-carte-cadeau-500-euros-2026",
+   "desc": "Participez gratuitement au tirage au sort 4 PIEDS jusqu’au 25 décembre 2026. Une carte cadeau de 500 € à gagner, avec inscription obligatoire à la newsletter.",
+   "src": "BonsPlansMania",
+   "org": "4 pieds noel carte cadeau 500 euros",
+   "prize": ", avec inscription obligatoire à la newsletter",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Jackpot de Noël Adopt 2026 : des cadeaux parfumés à gagner jusqu’au 24 décembre",
+   "url": "https://bonsplansmania.fr/article/concours-adopt-jackpot-noel-2026",
+   "desc": "Adopt organise son Jackpot de Noël pour les adultes en France métropolitaine et en Corse. Découvrez les lots et les conditions du règlement avant de participer.",
+   "src": "BonsPlansMania",
+   "org": "adopt jackpot noel",
+   "prize": "Adopt organise son Jackpot de Noël pour les adultes en France métropolitaine et en Corse. Découvrez les lots et les conditions du règlement ",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Jeu Afflelou 2026 : un an de lentilles ou un bon de 10 € à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-afflelou-roue-ephemere-2026",
+   "desc": "Tentez l’instant gagnant L’ÉPHÉMÈRE jusqu’au 31 décembre : Ticket d’Or de 24 boîtes de lentilles ou bon de 10 € réservé à la gamme. Une participation par personne.",
+   "src": "BonsPlansMania",
+   "org": "afflelou roue ephemere",
+   "prize": "Tentez l’instant gagnant L’ÉPHÉMÈRE jusqu’au 31 décembre : Ticket d’Or de 24 boîtes de lentilles ou bon de 10 € réservé à la gamme. Une part",
+   "end": "2026-12-31",
+   "types": [
+    "quotidien",
+    "instant"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Aix en Bus 2026 : des cadeaux à retirer à Aix-en",
+   "url": "https://bonsplansmania.fr/article/concours-aix-en-bus-calendrier-avent-2026",
+   "desc": "Aix en Bus propose des cadeaux locaux par instants gagnants. Retrait obligatoire à Aix-en-Provence.",
+   "src": "BonsPlansMania",
+   "org": "aix en bus calendrier avent",
+   "prize": "Aix en Bus propose des cadeaux locaux par instants gagnants. Retrait obligatoire à Aix-en-Provence.",
+   "end": "2026-12-26",
+   "types": [
+    "quotidien",
+    "instant"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Jeu de la Tentation ALDI : des cartes cadeaux et 2 500 € de courses à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-aldi-jeu-tentation-noel-cartes-cadeaux-2026",
+   "desc": "Jouez sans achat jusqu’au 3 janvier 2027 : cartes cadeaux ALDI de 10 € et 30 €, plus 2 500 € au tirage final. Newsletter facultative.",
+   "src": "BonsPlansMania",
+   "org": "aldi jeu tentation noel cartes cadeaux",
+   "prize": "Jouez sans achat jusqu’au 3 janvier 2027 : cartes cadeaux ALDI de 10 € et 30 €, plus 2 500 € au tirage final. Newsletter facultative.",
+   "end": "2027-01-03",
+   "types": [
+    "quotidien",
+    "instant"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Allier Bourbonnais 2026 : jouez chaque jour avec Allen",
+   "url": "https://bonsplansmania.fr/article/concours-allier-bourbonnais-allen-calendrier-avent-2026",
+   "desc": "Répondez de 8 h à 18 h jusqu’au 24 décembre pour tenter de gagner des cadeaux bourbonnais. Concours gratuit, lots à retirer à Moulins avant le 31 janvier 2027.",
+   "src": "BonsPlansMania",
+   "org": "Allier Bourbonnais",
+   "prize": "Répondez de 8 h à 18 h jusqu’au 24 décembre pour tenter de gagner des cadeaux bourbonnais. Concours gratuit, lots à retirer à Moulins avant ",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Gagnez une couette Cocoon 4 saisons et oreillers Douillet",
+   "url": "https://www.jeu-concours.biz/2026/12/02/concours-merinos-gagner-couette-cocoon-4-saisons-oreillers-douillet.html",
+   "desc": "Gagnez une couette 4 saisons Cocoon et 2 oreillers Douillet d’une valeur de 215&euro;. Confort et douceur garantis pour des nuits parfaites avec Merinos.",
+   "src": "Jeu-Concours.biz",
+   "org": "n°485359",
+   "prize": "une couette 4 saisons Cocoon et 2 oreillers Douillet d’une valeur de 215&euro;",
+   "types": [
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Gagnez 2 oreillers Nuance et une couette hiver &ndash; Epeda",
+   "url": "https://www.jeu-concours.biz/2026/12/02/concours-epeda-gagner-2-oreillers-nuance-couette-hiver.html",
+   "desc": "Gagnez 2 oreillers Nuance et une couette hiver d'une valeur de 439&euro;. Profitez d'un confort optimal avec ce lot exclusif signé Epeda.",
+   "src": "Jeu-Concours.biz",
+   "org": "n°485358",
+   "prize": "2 oreillers Nuance et une couette hiver d'une valeur de 439&euro;",
+   "types": [
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Gagnez une couette tempérée et oreillers memo 3 en 1",
+   "url": "https://www.jeu-concours.biz/2026/12/02/concours-bultex-gagner-couette-temperee-oreillers-memo-3-1.html",
+   "desc": "Gagnez une couette tempérée 18-21&deg;C et 2 oreillers memo 3 en 1 pour un confort optimal. Participez vite et transformez vos nuits avec Bultex !",
+   "src": "Jeu-Concours.biz",
+   "org": "n°485357",
+   "prize": "une couette tempérée 18-21&deg;C et 2 oreillers memo 3 en 1 pour un confort optimal",
+   "types": [
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Gagnez une carte cadeau Airbnb 1200&euro; avec Mastercard",
+   "url": "https://www.jeu-concours.biz/2026/12/01/concours-mastercard-gagner-carte-cadeau-airbnb-1200-euros.html",
+   "desc": "Tentez de gagner 20 cartes cadeaux Airbnb de 1200&euro; ou 556 cartes de 150&euro; en participant au tirage au sort Mastercard. Profitez-en vite !",
+   "src": "Jeu-Concours.biz",
+   "org": "n°484985",
+   "prize": "20 cartes cadeaux Airbnb de 1200&euro; ou 556 cartes de 150&euro; en participant au tirage au sort Mastercard",
+   "types": [
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  },
+  {
+   "title": "Jeu Mot du Jour Cdiscount : toutes les réponses en direct !",
+   "url": "https://www.jeu-concours.biz/2023/02/27/concours-cdiscount-jeu-mot-du-jour-cdiscount.html",
+   "desc": "Gagnez des bons d'achat de 500&euro; en trouvant chaque jour le mot du jour Cdiscount. Découvrez ici, chaque jour, la nouvelle réponse du mot du jour.",
+   "src": "Jeu-Concours.biz",
+   "org": "Mot du Jour Cdiscount",
+   "prize": "des bons d'achat de 500&euro; en trouvant chaque jour le mot du jour Cdiscount",
+   "types": [
+    "quotidien",
+    "instant"
+   ],
+   "enriched": true,
+   "first": "2026-12-02T12:25:05.474Z"
+  }
+ ]
+}
