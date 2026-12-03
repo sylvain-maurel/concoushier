@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-02T19:13:04.390Z",
- "count": 36,
+ "updatedAt": "2026-12-03T07:35:52.133Z",
+ "count": 46,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,150 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Calendrier de l’Avent Parc Spirou et Wave Island 2026 : billets, Pass Saison et goodies à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-calendrier-avent-parc-spirou-wave-island-2026",
+   "desc": "Parc Spirou Provence et Wave Island proposent huit rendez-vous de Noël avec des billets, Pass Saison et goodies à gagner. Chaque concours reste ouvert 48 heures.",
+   "src": "BonsPlansMania",
+   "org": "calendrier avent parc spirou wave island",
+   "prize": "Parc Spirou Provence et Wave Island proposent huit rendez-vous de Noël avec des billets, Pass Saison et goodies à gagner. Chaque concours re",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-03T07:35:52.133Z"
+  },
+  {
+   "title": "Concours Garancia et Le Comptoir de Mathilde : quatre lots de coffrets de Noël à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-garancia-comptoir-mathilde-coffrets-noel-2026",
+   "desc": "Deux coffrets beauté Garancia et trois coffrets gourmands composent chacun des quatre lots. Participez avant le 8 décembre, sans inscription obligatoire aux newsletters.",
+   "src": "BonsPlansMania",
+   "org": "garancia comptoir mathilde coffrets noel",
+   "prize": "Deux coffrets beauté Garancia et trois coffrets gourmands composent chacun des quatre lots. Participez avant le 8 décembre, sans inscription",
+   "end": "2026-12-08",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-03T07:35:52.133Z"
+  },
+  {
+   "title": "Concours Autosur 2026 : une carte parcs d’attractions de 500 € à gagner tous les quinze jours",
+   "url": "https://bonsplansmania.fr/article/concours-autosur-wonderbox-parcs-attractions-500-euros-2026",
+   "desc": "Autosur propose une carte Wonderbox Parcs d’Attractions de 500 € à gagner tous les quinze jours. Jeu sans achat réservé aux adultes propriétaires d’un véhicule.",
+   "src": "BonsPlansMania",
+   "org": "Autosur",
+   "prize": "tous les quinze jours",
+   "end": "2026-12-31",
+   "types": [
+    "quotidien"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-03T07:35:52.133Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Astérix 2026 : une hotte de cadeaux et un séjour à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-calendrier-avent-asterix-hotte-noel-2026",
+   "desc": "Ouvrez une case par jour pour ajouter une chance au tirage final du calendrier Astérix. Contenus numériques, codes promo et une hotte de cadeaux à gagner.",
+   "src": "BonsPlansMania",
+   "org": "calendrier avent asterix hotte noel",
+   "prize": "Ouvrez une case par jour pour ajouter une chance au tirage final du calendrier Astérix. Contenus numériques, codes promo et une hotte de cad",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-03T07:35:52.133Z"
+  },
+  {
+   "title": "Calendrier de l’Avent SharkNinja 2026 : trois lots à gagner et des codes promo chaque jour",
+   "url": "https://bonsplansmania.fr/article/concours-calendrier-avent-sharkninja-2026",
+   "desc": "Répondez à une question par jour et choisissez votre lot : machine à café Ninja, masque Shark CryoGlow ou aspirateur PowerLite. Jeu gratuit jusqu’au 24 décembre.",
+   "src": "BonsPlansMania",
+   "org": "calendrier avent sharkninja",
+   "prize": "Répondez à une question par jour et choisissez votre lot : machine à café Ninja, masque Shark CryoGlow ou aspirateur PowerLite. Jeu gratuit ",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-03T07:35:52.133Z"
+  },
+  {
+   "title": "Calendrier Fnac × Google 2026 : des cadeaux Pixel à gagner chaque jour",
+   "url": "https://bonsplansmania.fr/article/concours-fnac-google-sapin-surprises-noel-2026",
+   "desc": "Ouvrez la case du jour du Sapin des Surprises Fnac × Google et tentez de gagner un cadeau Pixel. Un calendrier gratuit à instants gagnants jusqu’au 24 décembre.",
+   "src": "BonsPlansMania",
+   "org": "fnac google sapin surprises noel",
+   "prize": "un cadeau Pixel",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien",
+    "instant"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-03T07:35:52.133Z"
+  },
+  {
+   "title": "Calendrier Hager 2026 : puzzles, cadeaux et iPhone 17 à gagner jusqu’au 24 décembre",
+   "url": "https://bonsplansmania.fr/article/concours-hager-calendrier-avent-2026",
+   "desc": "Résolvez le puzzle quotidien Hager jusqu’au 24 décembre 2026. Gourdes, tournevis et enceintes à gagner ; dix jours réussis pour accéder au tirage d’un iPhone 17.",
+   "src": "BonsPlansMania",
+   "org": "hager calendrier avent",
+   "prize": "; dix jours réussis pour accéder au tirage d’un iPhone 17",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-03T07:35:52.133Z"
+  },
+  {
+   "title": "Concours Kidiklik Alsace Noël 2026 : des sorties en famille à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-kidiklik-alsace-noel-sorties-famille-2026",
+   "desc": "Kidiklik Alsace annonce un lot de six sorties pour une famille, avec une chance supplémentaire au tirage national Europa-Park. Tirage local annoncé le 15 décembre.",
+   "src": "BonsPlansMania",
+   "org": "kidiklik alsace noel sorties famille",
+   "prize": "Kidiklik Alsace annonce un lot de six sorties pour une famille, avec une chance supplémentaire au tirage national Europa-Park. Tirage local ",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-03T07:35:52.133Z"
+  },
+  {
+   "title": "Gagnez un réveil éducatif poire enfant avec veilleuse",
+   "url": "https://www.jeu-concours.biz/2026/12/04/test-produits-opinagora-gagner-reveil-educatif-poire-enfant-veilleuse.html",
+   "desc": "Tentez d'&ecirc;tre sélectionné(e) pour tester 30 réveils éducatifs et veilleuses en forme de poire, parfaits pour les enfants. Participez vite sur Opinagora !",
+   "src": "Jeu-Concours.biz",
+   "org": "n°485567",
+   "prize": "Tentez d'&ecirc;tre sélectionné(e) pour tester 30 réveils éducatifs et veilleuses en forme de poire, parfaits pour les enfants. Participez v",
+   "types": [],
+   "enriched": true,
+   "first": "2026-12-03T07:35:52.133Z"
+  },
+  {
+   "title": "Gagnez 150 bo&icirc;tes de sticks thé glacé IceTea avec Opinagora",
+   "url": "https://www.jeu-concours.biz/2026/12/03/test-produits-opinagora-gagner-150-boites-sticks-the-glace-icetea.html",
+   "desc": "Tentez d'&ecirc;tre sélectionné(e) pour tester 150 bo&icirc;tes de 12 sticks thé glacé maison IceTea. Participez vite à ce test produit exclusif avec Opinagora !",
+   "src": "Jeu-Concours.biz",
+   "org": "n°485566",
+   "prize": "Tentez d'&ecirc;tre sélectionné(e) pour tester 150 bo&icirc;tes de 12 sticks thé glacé maison IceTea. Participez vite à ce test produit excl",
+   "types": [],
+   "enriched": true,
+   "first": "2026-12-03T07:35:52.133Z"
+  },
   {
    "title": "Concours Air Corsica Rennes : 10 voyages pour deux à gagner jusqu’au 20 décembre 2026",
    "url": "https://bonsplansmania.fr/article/concours-air-corsica-rennes-noel-2026",
