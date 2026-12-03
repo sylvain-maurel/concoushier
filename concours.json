@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-03T07:35:52.133Z",
- "count": 46,
+ "updatedAt": "2026-12-03T13:27:29.678Z",
+ "count": 47,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,22 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Calendrier Macif 2026 : trouvez les mots et tentez de gagner des cadeaux",
+   "url": "https://bonsplansmania.fr/article/concours-calendrier-prevention-macif-2026",
+   "desc": "Un jeu de mots autour de la prévention, avec des tirages au sort et plusieurs types de cadeaux annoncés en décembre.",
+   "src": "BonsPlansMania",
+   "org": "calendrier prevention macif",
+   "prize": "Un jeu de mots autour de la prévention, avec des tirages au sort et plusieurs types de cadeaux annoncés en décembre.",
+   "end": "2026-12-31",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-03T13:27:29.678Z"
+  },
   {
    "title": "Calendrier de l’Avent Parc Spirou et Wave Island 2026 : billets, Pass Saison et goodies à gagner",
    "url": "https://bonsplansmania.fr/article/concours-calendrier-avent-parc-spirou-wave-island-2026",
