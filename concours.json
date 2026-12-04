@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-04T06:13:58.119Z",
- "count": 49,
+ "updatedAt": "2026-12-04T12:17:05.384Z",
+ "count": 51,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,37 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Calendrier de l’Avent Jack & Jones 2026 : des cadeaux et un an de jeans à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-calendrier-avent-jack-jones-2026",
+   "desc": "Jack & Jones propose des surprises de l’Avent aux membres &CLUB, avec une participation par semaine et un tirage au sort pour gagner un an de jeans.",
+   "src": "BonsPlansMania",
+   "org": "calendrier avent jack jones",
+   "prize": "Jack & Jones propose des surprises de l’Avent aux membres &CLUB, avec une participation par semaine et un tirage au sort pour gagner un an d",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-04T12:17:05.384Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Les Inrocks 2026 : des cadeaux jusqu’au 24 décembre",
+   "url": "https://bonsplansmania.fr/article/concours-calendrier-avent-les-inrocks-2026",
+   "desc": "Ouvrez les cases du calendrier Les Inrocks : découvertes culturelles et cadeaux à gagner. Un compte est demandé pour participer aux tirages au sort.",
+   "src": "BonsPlansMania",
+   "org": "calendrier avent les inrocks",
+   "prize": "découvertes culturelles et cadeaux",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-04T12:17:05.384Z"
+  },
   {
    "title": "Calendrier de l’Avent BTP CFA : réductions et places de festival à gagner",
    "url": "https://bonsplansmania.fr/article/concours-calendrier-avent-btp-cfa-2026",
