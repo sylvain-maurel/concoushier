@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-05T06:10:27.648Z",
- "count": 54,
+ "updatedAt": "2026-12-05T12:00:35.653Z",
+ "count": 56,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,36 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Concours de Noël Chikin Bang : PS5 avec GTA 6 ou masque LED à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-noel-chikin-bang-coca-cola-ps5-masque-led-2026",
+   "desc": "Chikin Bang annonce un tirage au sort parmi les abonnés pour gagner une PS5 avec GTA 6 ou un masque LED. Découvrez les lots et les informations à vérifier avant de participer.",
+   "src": "BonsPlansMania",
+   "org": "Chikin Bang",
+   "prize": "Chikin Bang annonce un tirage au sort parmi les abonnés pour gagner une PS5 avec GTA 6 ou un masque LED. Découvrez les lots et les informati",
+   "end": "2026-12-05",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-05T12:00:35.653Z"
+  },
+  {
+   "title": "Concours de Noël La Croix L’Hebdo : 10 numéros à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-noel-la-croix-hebdo-10-numeros-2026",
+   "desc": "Donnez votre avis sur les Unes de La Croix L’Hebdo et tentez de gagner un abonnement avec accès numérique, jusqu’au 17 décembre 2026.",
+   "src": "BonsPlansMania",
+   "org": "noel la croix hebdo 10 numeros",
+   "prize": "un abonnement avec accès numérique, jusqu’au 17 décembre 2026",
+   "end": "2026-12-17",
+   "types": [
+    "quotidien"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-05T12:00:35.653Z"
+  },
   {
    "title": "Jeu de Noël Orange Pro : 21 lots à gagner, dont un Galaxy S26",
    "url": "https://bonsplansmania.fr/article/concours-orange-pro-mots-mysteres-noel-2026",
