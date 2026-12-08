@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-06T11:58:00.731Z",
- "count": 61,
+ "updatedAt": "2026-12-08T06:12:35.556Z",
+ "count": 63,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,38 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Concours Gaz de Bordeaux : Switch 2 et cartes Cultura jusqu’au 12 décembre",
+   "url": "https://bonsplansmania.fr/article/concours-gaz-de-bordeaux-hotte-noel-switch2-2026",
+   "desc": "La Hotte de Noël Gaz de Bordeaux propose un jeu d’alignement : une Switch 2 parmi les 15 meilleurs scores, plus des cartes Cultura et des peluches par tirage au sort.",
+   "src": "BonsPlansMania",
+   "org": "gaz de bordeaux hotte noel switch2",
+   "prize": "La Hotte de Noël Gaz de Bordeaux propose un jeu d’alignement : une Switch 2 parmi les 15 meilleurs scores, plus des cartes Cultura et des pe",
+   "end": "2026-12-12",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-08T06:12:35.556Z"
+  },
+  {
+   "title": "Concours Pierre & Vacances × Rivadouce : un séjour pour quatre et 13 bons d’achat à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-pierre-vacances-rivadouce-decembre-2026",
+   "desc": "Jusqu’au 24 décembre à 23 h 59, tentez de gagner sept nuits pour quatre personnes ou un bon d’achat Rivadouce. Jeu gratuit réservé aux adultes de France métropolitaine, Corse incluse.",
+   "src": "BonsPlansMania",
+   "org": "pierre vacances rivadouce decembre",
+   "prize": "sept nuits pour quatre personnes ou un bon d’achat Rivadouce",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-08T06:12:35.556Z"
+  },
   {
    "title": "Jeu de Noël Cache Cache : un bon de 200 € et des coupons à gagner",
    "url": "https://bonsplansmania.fr/article/concours-cache-cache-hotel-noel-200-euros-coupons-2026",
