@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-08T06:12:35.556Z",
- "count": 63,
+ "updatedAt": "2026-12-08T12:16:34.764Z",
+ "count": 65,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,37 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Concours Bayard Jeunesse : livres et abonnements à gagner jusqu’au 25 décembre",
+   "url": "https://bonsplansmania.fr/article/concours-bayard-jeunesse-noel-roue-fortune-decembre-2026",
+   "desc": "La roue de Noël Bayard Jeunesse propose des livres, des abonnements et des bons d’achat. Découvrez les lots et les conditions du jeu, notamment la remise avec minimum d’achat.",
+   "src": "BonsPlansMania",
+   "org": "Bayard Jeunesse",
+   "prize": "La roue de Noël Bayard Jeunesse propose des livres, des abonnements et des bons d’achat. Découvrez les lots et les conditions du jeu, notamm",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-08T12:16:34.764Z"
+  },
+  {
+   "title": "Concours Maxi Parc Astérix : 2 lots de 4 entrées à gagner avant le 27 décembre",
+   "url": "https://bonsplansmania.fr/article/concours-maxi-parc-asterix-noel-27-decembre-2026",
+   "desc": "Maxi met en jeu deux lots de quatre entrées au Parc Astérix. Concours gratuit pour les adultes résidant en France métropolitaine, du 7 au 27 décembre 2026.",
+   "src": "BonsPlansMania",
+   "org": "maxi parc asterix noel 27 decembre",
+   "prize": "Maxi met en jeu deux lots de quatre entrées au Parc Astérix. Concours gratuit pour les adultes résidant en France métropolitaine, du 7 au 27",
+   "end": "2026-12-27",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-08T12:16:34.764Z"
+  },
   {
    "title": "Concours Gaz de Bordeaux : Switch 2 et cartes Cultura jusqu’au 12 décembre",
    "url": "https://bonsplansmania.fr/article/concours-gaz-de-bordeaux-hotte-noel-switch2-2026",
