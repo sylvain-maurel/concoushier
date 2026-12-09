@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-09T06:52:29.103Z",
- "count": 65,
+ "updatedAt": "2026-12-09T12:48:25.293Z",
+ "count": 66,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,22 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Concours Kiehl’s : 4 calendriers de l’Avent beauté à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-kiehls-calendriers-avent-lancome-nyx-loreal-2026",
+   "desc": "Kiehl’s, Lancôme, NYX et L’Oréal Paris : quatre calendriers de l’Avent sont annoncés dans ce jeu gratuit par instants gagnants, ouvert jusqu’au 15 décembre.",
+   "src": "BonsPlansMania",
+   "org": "Kiehl’s",
+   "prize": "Kiehl’s, Lancôme, NYX et L’Oréal Paris : quatre calendriers de l’Avent sont annoncés dans ce jeu gratuit par instants gagnants, ouvert jusqu",
+   "end": "2026-12-15",
+   "types": [
+    "quotidien",
+    "instant"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-09T12:48:25.293Z"
+  },
   {
    "title": "Concours de Noël Chikin Bang : PS5 avec GTA 6 ou masque LED à gagner",
    "url": "https://bonsplansmania.fr/article/concours-noel-chikin-bang-coca-cola-ps5-masque-led-2026",
