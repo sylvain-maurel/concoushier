@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-08T18:02:31.191Z",
- "count": 66,
+ "updatedAt": "2026-12-09T06:52:29.103Z",
+ "count": 65,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,21 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Concours de Noël Chikin Bang : PS5 avec GTA 6 ou masque LED à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-noel-chikin-bang-coca-cola-ps5-masque-led-2026",
+   "desc": "Chikin Bang annonce un tirage au sort parmi les abonnés pour gagner une PS5 avec GTA 6 ou un masque LED. Découvrez les lots et les informations à vérifier avant de participer.",
+   "src": "BonsPlansMania",
+   "org": "Chikin Bang",
+   "prize": "Chikin Bang annonce un tirage au sort parmi les abonnés pour gagner une PS5 avec GTA 6 ou un masque LED. Découvrez les lots et les informati",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-09T06:52:29.103Z"
+  },
   {
    "title": "Gagnez des skis Head et une tenue Picture avec Glisshop",
    "url": "https://www.jeu-concours.biz/2026/12/09/concours-glisshop-gagner-skis-head-tenue-picture.html",
@@ -158,20 +173,6 @@
     "quotidien"
    ],
    "achat": false,
-   "enriched": true,
-   "first": "2026-12-05T17:56:58.529Z"
-  },
-  {
-   "title": "Concours Vahiné : un séjour au Parc Astérix pour 4 à gagner",
-   "url": "https://bonsplansmania.fr/article/concours-noel-vahine-parc-asterix-2026",
-   "desc": "Vahiné met en jeu un séjour au Parc Astérix pour quatre personnes et neuf coffrets de pâtisserie. Participez avant la fin du 8 décembre 2026.",
-   "src": "BonsPlansMania",
-   "org": "noel vahine parc asterix",
-   "prize": "Vahiné met en jeu un séjour au Parc Astérix pour quatre personnes et neuf coffrets de pâtisserie. Participez avant la fin du 8 décembre 2026",
-   "end": "2026-12-08",
-   "types": [
-    "quotidien"
-   ],
    "enriched": true,
    "first": "2026-12-05T17:56:58.529Z"
   },
@@ -328,22 +329,6 @@
     "quotidien",
     "tirage"
    ],
-   "enriched": true,
-   "first": "2026-12-03T07:35:52.133Z"
-  },
-  {
-   "title": "Concours Garancia et Le Comptoir de Mathilde : quatre lots de coffrets de Noël à gagner",
-   "url": "https://bonsplansmania.fr/article/concours-garancia-comptoir-mathilde-coffrets-noel-2026",
-   "desc": "Deux coffrets beauté Garancia et trois coffrets gourmands composent chacun des quatre lots. Participez avant le 8 décembre, sans inscription obligatoire aux newsletters.",
-   "src": "BonsPlansMania",
-   "org": "garancia comptoir mathilde coffrets noel",
-   "prize": "Deux coffrets beauté Garancia et trois coffrets gourmands composent chacun des quatre lots. Participez avant le 8 décembre, sans inscription",
-   "end": "2026-12-08",
-   "types": [
-    "quotidien",
-    "tirage"
-   ],
-   "achat": false,
    "enriched": true,
    "first": "2026-12-03T07:35:52.133Z"
   },
