@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-09T12:48:25.293Z",
- "count": 66,
+ "updatedAt": "2026-12-10T06:59:16.662Z",
+ "count": 67,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,22 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Concours Maxi x Futuroscope : 4 lots de 4 entrées à gagner pour Noël — jusqu’au 20 décembre",
+   "url": "https://bonsplansmania.fr/article/concours-maxi-futuroscope-nuits-magiques-noel-2026",
+   "desc": "Tentez de gagner quatre entrées au Futuroscope avec Maxi. Concours gratuit jusqu’au 20 décembre 2026, réservé aux adultes de France métropolitaine.",
+   "src": "BonsPlansMania",
+   "org": "maxi futuroscope nuits magiques noel",
+   "prize": "quatre entrées au Futuroscope avec Maxi",
+   "end": "2026-12-20",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-10T06:59:16.662Z"
+  },
   {
    "title": "Concours Kiehl’s : 4 calendriers de l’Avent beauté à gagner",
    "url": "https://bonsplansmania.fr/article/concours-kiehls-calendriers-avent-lancome-nyx-loreal-2026",
