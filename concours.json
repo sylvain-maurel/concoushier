@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-10T06:59:16.662Z",
- "count": 67,
+ "updatedAt": "2026-12-11T06:48:47.561Z",
+ "count": 68,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,17 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Gagnez des cartes cadeaux multi-enseignes",
+   "url": "https://www.jeu-concours.biz/2026/12/11/concours-rmc-gagner-cartes-cadeaux-multi-enseignes.html",
+   "desc": "Donnez votre avis et tentez de gagner des cartes cadeaux multi-enseignes ou dans vos magasins préférés. Participez au jeu-concours, tentez votre chance !",
+   "src": "Jeu-Concours.biz",
+   "org": "n°487275",
+   "prize": "des cartes cadeaux multi-enseignes ou dans vos magasins préférés",
+   "types": [],
+   "enriched": true,
+   "first": "2026-12-11T06:48:47.561Z"
+  },
   {
    "title": "Concours Maxi x Futuroscope : 4 lots de 4 entrées à gagner pour Noël — jusqu’au 20 décembre",
    "url": "https://bonsplansmania.fr/article/concours-maxi-futuroscope-nuits-magiques-noel-2026",
