@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-11T06:48:47.561Z",
- "count": 68,
+ "updatedAt": "2026-12-13T07:13:01.611Z",
+ "count": 67,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -109,22 +109,6 @@
    "achat": false,
    "enriched": true,
    "first": "2026-12-08T12:16:34.764Z"
-  },
-  {
-   "title": "Concours Gaz de Bordeaux : Switch 2 et cartes Cultura jusqu’au 12 décembre",
-   "url": "https://bonsplansmania.fr/article/concours-gaz-de-bordeaux-hotte-noel-switch2-2026",
-   "desc": "La Hotte de Noël Gaz de Bordeaux propose un jeu d’alignement : une Switch 2 parmi les 15 meilleurs scores, plus des cartes Cultura et des peluches par tirage au sort.",
-   "src": "BonsPlansMania",
-   "org": "gaz de bordeaux hotte noel switch2",
-   "prize": "La Hotte de Noël Gaz de Bordeaux propose un jeu d’alignement : une Switch 2 parmi les 15 meilleurs scores, plus des cartes Cultura et des pe",
-   "end": "2026-12-12",
-   "types": [
-    "quotidien",
-    "tirage"
-   ],
-   "achat": false,
-   "enriched": true,
-   "first": "2026-12-08T06:12:35.556Z"
   },
   {
    "title": "Concours Pierre & Vacances × Rivadouce : un séjour pour quatre et 13 bons d’achat à gagner",
