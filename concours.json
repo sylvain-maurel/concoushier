@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-14T07:13:25.735Z",
- "count": 66,
+ "updatedAt": "2026-12-14T12:55:34.257Z",
+ "count": 70,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,64 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Gagnez la box Cosmopolitan Édition Noël et ses 13 surprises beauté d’une valeur totale de 249,20 €",
+   "url": "https://bonsplansmania.fr/article/concours-box-cosmopolitan-edition-noel-2026",
+   "desc": "Cosmopolitan met en jeu une box de Noël avec soins, maquillage et bijou surprise. Participez gratuitement jusqu’au 25 décembre 2026 dès 15 ans en France métropolitaine.",
+   "src": "BonsPlansMania",
+   "org": "box cosmopolitan edition noel",
+   "prize": "Cosmopolitan met en jeu une box de Noël avec soins, maquillage et bijou surprise. Participez gratuitement jusqu’au 25 décembre 2026 dès 15 a",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-14T12:55:34.257Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Le Slip Français 2026, un cadeau à gagner chaque jour jusqu’au 24 décembre",
+   "url": "https://bonsplansmania.fr/article/concours-calendrier-avent-le-slip-francais-2026",
+   "desc": "Le Slip Français réunit 24 entreprises françaises pour son calendrier de l’Avent. Ouvrez la case du jour et tentez votre chance gratuitement jusqu’au 24 décembre à 23 h 59.",
+   "src": "BonsPlansMania",
+   "org": "calendrier avent le slip francais",
+   "prize": "Le Slip Français réunit 24 entreprises françaises pour son calendrier de l’Avent. Ouvrez la case du jour et tentez votre chance gratuitement",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-14T12:55:34.257Z"
+  },
+  {
+   "title": "Jumanji, Bienvenue dans notre monde : 10 invitations au cinéma pour deux et des cadeaux à gagner sur M6+",
+   "url": "https://bonsplansmania.fr/article/concours-m6-jumanji-bienvenue-dans-notre-monde-cinema-2026",
+   "desc": "M6+ offre à 10 gagnants une séance de cinéma pour deux et cinq objets du film Jumanji, Bienvenue dans notre monde. Participez avant le 27 décembre 2026 à 23 h 59.",
+   "src": "BonsPlansMania",
+   "prize": "M6+ offre à 10 gagnants une séance de cinéma pour deux et cinq objets du film Jumanji, Bienvenue dans notre monde. Participez avant le 27 dé",
+   "end": "2026-12-27",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-14T12:55:34.257Z"
+  },
+  {
+   "title": "Gagnez 1000 euros de bons d'achat",
+   "url": "https://www.jeu-concours.biz/2026/12/15/concours-lebonnumero-gagner-1000-euros-bons-achat.html",
+   "desc": "Tentez de gagner 1000 euros de bons d'achat pour vos courses en trouvant 6 bons numéros avec LeBonNumero. Participez dès maintenant et tentez votre chance !",
+   "src": "Jeu-Concours.biz",
+   "org": "n°487735",
+   "prize": "1000 euros de bons d'achat pour vos courses en trouvant 6 bons numéros avec LeBonNumero",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-14T12:55:34.257Z"
+  },
   {
    "title": "Gagnez des cartes cadeaux multi-enseignes",
    "url": "https://www.jeu-concours.biz/2026/12/11/concours-rmc-gagner-cartes-cadeaux-multi-enseignes.html",
