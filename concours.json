@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-18T05:51:48.984Z",
- "count": 71,
+ "updatedAt": "2026-12-18T11:50:11.986Z",
+ "count": 115,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,631 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Jeu concours La Villageoise : gagnez une lunchbox jusqu’au 18 décembre 2026",
+   "url": "https://bonsplansmania.fr/article/concours-la-villageoise-lunchbox-decembre-2026",
+   "desc": "Tentez de gagner une lunchbox La Villageoise en cuisine d’une valeur de 7,50 €. Jeu gratuit jusqu’au 18 décembre 2026 à 23 h 59.",
+   "src": "BonsPlansMania",
+   "org": "La Villageoise",
+   "prize": "une lunchbox Jusqu’au 18 décembre 2026 à 23:59 (Paris)",
+   "end": "2026-12-18",
+   "types": [
+    "quotidien"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Roul’hotte de Noël Les Petits Bidons : un an de lessive à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-les-petits-bidons-roulhotte-noel-2026",
+   "desc": "La roue de Noël Les Petits Bidons propose des produits, des réductions et un an de lessive parmi les lots. Participation via un popup avec inscription à la newsletter.",
+   "src": "BonsPlansMania",
+   "prize": "un an de lessive",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien",
+    "instant"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Alsa 2026 : découvrez la case du jour",
+   "url": "https://bonsplansmania.fr/article/concours-alsa-calendrier-avent-2026",
+   "desc": "Alsa donne accès à un calendrier de l’Avent en ligne de 24 cases. Découvrez la surprise du jour et consultez les modalités avant toute participation.",
+   "src": "BonsPlansMania",
+   "org": "Alsa",
+   "prize": "Alsa donne accès à un calendrier de l’Avent en ligne de 24 cases. Découvrez la surprise du jour et consultez les modalités avant toute parti",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Bioderma 2026 : routines, trousses et offres dans la popup",
+   "url": "https://bonsplansmania.fr/article/concours-bioderma-calendrier-avent-2026",
+   "desc": "Découvrez le calendrier Bioderma annoncé 100 % gagnant dans une popup : routines, trousses et offres exclusives. Conditions de participation et d’utilisation des cadeaux à confirmer.",
+   "src": "BonsPlansMania",
+   "org": "Bioderma",
+   "prize": "Découvrez le calendrier Bioderma annoncé 100 % gagnant dans une popup : routines, trousses et offres exclusives. Conditions de participation",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien",
+    "instant",
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Etam 2026 : une nouvelle case chaque jour à 8 h",
+   "url": "https://bonsplansmania.fr/article/concours-etam-calendrier-avent-2026",
+   "desc": "Etam annonce des surprises et des cadeaux à gagner dans son calendrier de l’Avent. Une nouvelle case s’ouvre chaque jour à 8 h, selon le visuel transmis.",
+   "src": "BonsPlansMania",
+   "org": "Etam",
+   "prize": "dans son calendrier de l’Avent",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Concours Familiscope Noël Gaulois : 10 lots de 4 entrées au Parc Astérix à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-familiscope-parc-asterix-noel-gaulois-2026",
+   "desc": "Familiscope met en jeu dix lots de quatre entrées au Parc Astérix à l’occasion de Noël Gaulois. Découvrez les modalités sur le site officiel.",
+   "src": "BonsPlansMania",
+   "org": "Familiscope Noël Gaulois",
+   "prize": "10 lots de 4 entrées au Parc Astérix",
+   "end": "2027-01-03",
+   "types": [],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Husse 2026 : des surprises pour les animaux",
+   "url": "https://bonsplansmania.fr/article/concours-husse-calendrier-avent-2026",
+   "desc": "Husse propose un formulaire pour son concours de l’Avent 2026. Le visuel du premier jour présente un jouet à tirer. Participation en France.",
+   "src": "BonsPlansMania",
+   "org": "Husse",
+   "prize": "Husse propose un formulaire pour son concours de l’Avent 2026. Le visuel du premier jour présente un jouet à tirer. Participation en France.",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien",
+    "instant",
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "L’Avent ManoClub 2026 : des bons de 5 € à gagner avec un compte ManoMano",
+   "url": "https://bonsplansmania.fr/article/concours-manomano-avent-manoclub-2026",
+   "desc": "Le calendrier ManoClub propose des bons de 5 € avec résultat immédiat. Un compte ManoMano ou ManoManoPro est nécessaire .",
+   "src": "BonsPlansMania",
+   "prize": "des bons de 5 €",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien",
+    "instant"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Odalys 2026 : séjours et cadeaux à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-odalys-calendrier-avent-2026",
+   "desc": "Découvrez le calendrier de l’Avent Odalys : trois séjours annoncés, des jouets Janod et des cadeaux Smartphoto. Conditions à confirmer auprès de l’organisateur.",
+   "src": "BonsPlansMania",
+   "org": "Odalys",
+   "prize": "séjours et cadeaux",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Concours de Noël Pocket Express : cinq lots de cinq livres à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-pocket-express-noel-2026",
+   "desc": "Choisissez votre wagon et tentez de gagner cinq livres Pocket selon votre thème préféré.",
+   "src": "BonsPlansMania",
+   "org": "Pocket Express",
+   "prize": "cinq lots de cinq livres",
+   "end": "2027-01-31",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Ravensburger : découvrez la case du jour",
+   "url": "https://bonsplansmania.fr/article/concours-ravensburger-calendrier-avent-2026",
+   "desc": "Ravensburger invite à ouvrir la porte du jour pour tenter de gagner un lot.",
+   "src": "BonsPlansMania",
+   "org": "Ravensburger",
+   "prize": "Ravensburger invite à ouvrir la porte du jour pour tenter de gagner un lot.",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Son-Vidéo.com 2026 : 24 lots hi-fi et home",
+   "url": "https://bonsplansmania.fr/article/concours-son-video-calendrier-avent-instagram-2026",
+   "desc": "Son-Vidéo.com annonce 24 lots hi-fi et home-cinéma à gagner sur son compte Instagram. Le 1er décembre met en avant une Muse MT-208 AT. Conditions à vérifier.",
+   "src": "BonsPlansMania",
+   "org": "Son-Vidéo.com",
+   "prize": "sur son compte Instagram",
+   "end": "2026-12-27",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Calendrier de Noël Søstrene Grene 2026 : des meubles à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-sostrene-grene-calendrier-noel-2026",
+   "desc": "Des jeux à découvrir chaque jour, des tirages hebdomadaires et deux chaises en chêne massif annoncées comme grand prix.",
+   "src": "BonsPlansMania",
+   "org": "Søstrene Grene",
+   "prize": "des meubles",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Calendrier de l’Avent MyRugby TOP 14 : cadeaux rugby et surprises en décembre 2026",
+   "url": "https://bonsplansmania.fr/article/concours-top14-myrugby-calendrier-avent-2026",
+   "desc": "MyRugby annonce des places pour la finale du TOP 14, des ballons, une montre et d’autres cadeaux. Compte membre requis ; conditions détaillées à vérifier avant de jouer.",
+   "src": "BonsPlansMania",
+   "org": "MyRugby TOP 14",
+   "prize": "MyRugby annonce des places pour la finale du TOP 14, des ballons, une montre et d’autres cadeaux. Compte membre requis ; conditions détaillé",
+   "end": "2026-12-22",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Valence Romans 2026 : des cadeaux locaux à découvrir chaque jour",
+   "url": "https://bonsplansmania.fr/article/concours-valence-romans-calendrier-avent-2026",
+   "desc": "Valence Romans Tourisme annonce des cadeaux locaux du 1er au 25 décembre, avec un résultat immédiat après participation.",
+   "src": "BonsPlansMania",
+   "org": "Valence Romans",
+   "prize": "Valence Romans Tourisme annonce des cadeaux locaux du 1er au 25 décembre, avec un résultat immédiat après participation.",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien",
+    "instant"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Woodbrass 2026 : découvrez le concours de la case du jour",
+   "url": "https://bonsplansmania.fr/article/concours-woodbrass-calendrier-avent-2026",
+   "desc": "Woodbrass propose un calendrier musical avec un formulaire de concours dans la case du 1er décembre. Revenez découvrir les cases ; lots et conditions à confirmer auprès de l’organisateur.",
+   "src": "BonsPlansMania",
+   "org": "Woodbrass",
+   "prize": "Woodbrass propose un calendrier musical avec un formulaire de concours dans la case du 1er décembre. Revenez découvrir les cases ; lots et c",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien",
+    "instant",
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Notre Temps : 25 jours de surprises à découvrir",
+   "url": "https://bonsplansmania.fr/article/notre-temps-calendrier-avent-25-surprises-2026",
+   "desc": "Notre Temps annonce un calendrier de 25 jours de surprises mêlant découvertes, articles et idées. Les éventuels cadeaux à gagner restent à vérifier.",
+   "src": "BonsPlansMania",
+   "org": "Notre Temps",
+   "prize": "restent à vérifier",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Le Club Bricolage : 5 jeux Jackpot en novembre 2026",
+   "url": "https://bonsplansmania.fr/article/concours-leclub-bricolage-briconautes-juin-2026-7-jeux-concours-du-mois",
+   "desc": "Retrouvez les cinq jeux Jackpot du Club Bricolage et leurs formulaires, avec un miroir Faye, un panier garni et des lots pour le bricolage.",
+   "src": "BonsPlansMania",
+   "prize": "Retrouvez les cinq jeux Jackpot du Club Bricolage et leurs formulaires, avec un miroir Faye, un panier garni et des lots pour le bricolage.",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Concours Gallimard BD : 50 bandes dessinées à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-gallimard-nouveautes-bd-50-exemplaires-2026",
+   "desc": "Inscrivez-vous et lancez la roue du concours Nouveautés BD 2026 de Gallimard pour tenter de gagner l’un des 50 exemplaires.",
+   "src": "BonsPlansMania",
+   "org": "Gallimard BD",
+   "prize": "50 bandes dessinées",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Jeu Yooji : une roue gagnante avec un an de Yooji et des surprises",
+   "url": "https://bonsplansmania.fr/article/jeu-yooji-roue-gagnante-novembre-2026",
+   "desc": "Découvrez le jeu Yooji en pop-up : un an de Yooji, remises, cuillère, guide ou masterclass vidéo parmi les gains affichés. Participation par e-mail.",
+   "src": "BonsPlansMania",
+   "org": "Yooji",
+   "prize": "Découvrez le jeu Yooji en pop-up : un an de Yooji, remises, cuillère, guide ou masterclass vidéo parmi les gains affichés. Participation par",
+   "end": "2027-02-28",
+   "types": [],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Destinations Nature : 10 entrées au salon à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-destinations-nature-10-entrees-salon-2027",
+   "desc": "Tentez de gagner l’une des dix entrées annoncées par le jeu Destinations Nature. Salon du 11 au 14 mars 2027 à Paris Porte de Versailles.",
+   "src": "BonsPlansMania",
+   "prize": "10 entrées au salon",
+   "end": "2027-03-14",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Jeu NUOO : un calendrier de l’Avent et des avantages à gagner sur la roue",
+   "url": "https://bonsplansmania.fr/article/jeu-nuoo-roue-calendrier-avent-cadeaux-2026",
+   "desc": "Découvrez la roue NUOO dans la fenêtre du site : calendrier de l’Avent, crème visage et avantages commerciaux à gagner. Accès et conditions visibles.",
+   "src": "BonsPlansMania",
+   "org": "NUOO",
+   "prize": "un calendrier de l’Avent et des avantages",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien",
+    "instant"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Concours Halloween Husse 2026 : participez pour votre animal",
+   "url": "https://bonsplansmania.fr/article/concours-halloween-husse-chien-chat-cheval-2026",
+   "desc": "Participez gratuitement au concours Halloween Husse 2026 en choisissant de jouer pour votre chien, votre chat ou votre cheval. Formulaire en ligne tant qu’il reste ouvert.",
+   "src": "BonsPlansMania",
+   "org": "Halloween Husse",
+   "prize": "Participez gratuitement au concours Halloween Husse 2026 en choisissant de jouer pour votre chien, votre chat ou votre cheval. Formulaire en",
+   "end": "2026-12-31",
+   "types": [],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Concours Pocket New Horror : une box horrifique exclusive à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-lisez-pocket-new-horror-box-livres-cadeaux-2026",
+   "desc": "Participez gratuitement au concours Lisez et tentez de gagner une box Pocket New Horror avec deux romans, deux bougies, des stickers et des surprises.",
+   "src": "BonsPlansMania",
+   "org": "Pocket New Horror",
+   "prize": "une box horrifique exclusive",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Concours Love Radius : 5 porte",
+   "url": "https://bonsplansmania.fr/article/concours-la-boite-rose-love-radius-5-porte-bebes-hoodiecarrier2-2026",
+   "desc": "La Boîte Rose et Love Radius font gagner 5 porte-bébés HoodieCarrier2 Boyfriend d’une valeur de 139 € chacun. Participation gratuite en ligne.",
+   "src": "BonsPlansMania",
+   "org": "Love Radius",
+   "prize": "5 porte-bébés HoodieCarrier2",
+   "end": "2027-02-28",
+   "types": [
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Concours Mickey & Minnie : un kit de papeterie à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-orchestra-mickey-minnie-kit-papeterie-octobre-2026",
+   "desc": "Participez au quiz gratuit Disney et Orchestra pour tenter de gagner un kit de papeterie aux couleurs de Mickey et Minnie. Retrouvez les quatre réponses utiles.",
+   "src": "BonsPlansMania",
+   "org": "Mickey & Minnie",
+   "prize": "un kit de papeterie",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Concours Familiscope d’octobre 2026 : livres et sorties à gagner",
+   "url": "https://bonsplansmania.fr/article/familiscope-concours-famille-enfants-2026",
+   "desc": "Découvrez les concours Familiscope d’octobre 2026 : livres jeunesse, entrées au Parc Astérix, places pour le Puy du Fou et sorties en famille.",
+   "src": "BonsPlansMania",
+   "org": "Familiscope d’octobre",
+   "prize": "livres et sorties",
+   "end": "2026-12-27",
+   "types": [],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Concours Aubert x Baby Brezza : 3 appareils pour biberons à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-aubert-baby-brezza-preparateurs-sterilisateurs-octobre-2026",
+   "desc": "Participez au Grand Jeu Aubert x Baby Brezza pour tenter de gagner des préparateurs et stérilisateurs de biberons. Valeur totale annoncée : 468,90 €.",
+   "src": "BonsPlansMania",
+   "org": "Aubert x Baby Brezza",
+   "prize": "3 appareils pour biberons",
+   "end": "2027-02-28",
+   "types": [
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Concours Aubert : lots NUK et trio Solar à gagner",
+   "url": "https://bonsplansmania.fr/article/aubert-jeux-concours-puericulture-bebe-cybex-chicco-sauthon",
+   "desc": "Deux concours Aubert : un trio Solar William Kent 1733 de 487 € et trois lots NUK de 48 € chacun. Découvrez les visuels, les lots et les modalités.",
+   "src": "BonsPlansMania",
+   "org": "Aubert",
+   "prize": "lots NUK et trio Solar",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Pepsi : Grand Jeu Concours 2026",
+   "url": "https://bonsplansmania.fr/article/concours-pepsi-joy-pepsico-2026",
+   "desc": "Jeu concours Pepsi 2026 sur Joy PepsiCo : participez et tentez de gagner des lots exclusifs. Participation gratuite.",
+   "src": "BonsPlansMania",
+   "prize": "des lots exclusifs",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Femme Actuelle : Jeux Concours en Ligne",
+   "url": "https://bonsplansmania.fr/article/femme-actuelle-jeux-concours-cadeaux-gagner-2026",
+   "desc": "Femme Actuelle propose chaque semaine de nombreux jeux concours en ligne : voyages, soins beauté, électroménager, coffrets cadeaux. Participez gratuitement sur jeux.femmeactuelle.fr.",
+   "src": "BonsPlansMania",
+   "prize": "Femme Actuelle propose chaque semaine de nombreux jeux concours en ligne : voyages, soins beauté, électroménager, coffrets cadeaux. Particip",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Concours Love & Green 15 ans : 100% gagnant (cartes, produits)",
+   "url": "https://bonsplansmania.fr/article/jeu-concours-love-and-green-15-ans-100-pourcent-gagnant-2026",
+   "desc": "Love & Green fête ses 15 ans avec un jeu 100% gagnant : cartes cadeaux, produits gratuits et bons de réduction. Achetez un produit, jouez, gagnez !",
+   "src": "BonsPlansMania",
+   "org": "Love & Green 15 ans",
+   "prize": "Love & Green fête ses 15 ans avec un jeu 100% gagnant : cartes cadeaux, produits gratuits et bons de réduction. Achetez un produit, jouez, g",
+   "end": "2026-12-25",
+   "types": [
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Jeu Concours MAPA Assurances : Croisière 3 000€ + Lots Mensuels",
+   "url": "https://bonsplansmania.fr/article/jeu-concours-mapa-assurances-grand-jeu-croisiere-lots-2026",
+   "desc": "MAPA Assurances lance son grand jeu 2026 avec une croisière pour 2 (3 000€) et des lots mensuels : Thermomix, iPad, Disneyland, vol en montgolfière. Gratuit.",
+   "src": "BonsPlansMania",
+   "org": "MAPA Assurances",
+   "prize": "MAPA Assurances lance son grand jeu 2026 avec une croisière pour 2 (3 000€) et des lots mensuels : Thermomix, iPad, Disneyland, vol en montg",
+   "end": "2026-12-27",
+   "types": [
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "JouéClub Jeux Concours : Places de ciné Peppa Pig et jouets",
+   "url": "https://bonsplansmania.fr/article/joueclub-jeux-concours-jouets-2026",
+   "desc": "Participez aux jeux concours JouéClub : places de cinéma Peppa Pig, jouets Spin Master et cadeaux à gagner. Nouveaux concours régulièrement, participation gratuite.",
+   "src": "BonsPlansMania",
+   "prize": "places de cinéma Peppa Pig, jouets Spin Master et cadeaux",
+   "end": "2026-12-27",
+   "types": [
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Concours Journal de Mickey : jouets, livres, Disneyland à gagner",
+   "url": "https://bonsplansmania.fr/article/journal-de-mickey-concours-disney-enfants-2026",
+   "desc": "Le Journal de Mickey organise des concours réguliers : lots Disney, jouets, jeux vidéo, livres et expériences Disneyland Paris. Participation gratuite en ligne.",
+   "src": "BonsPlansMania",
+   "org": "Journal de Mickey",
+   "prize": "jouets, livres, Disneyland",
+   "end": "2026-12-27",
+   "types": [],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Lay's / PepsiCo Grand Jeu Joy : 51 virements de 1 000€ + des centaines de lots",
+   "url": "https://bonsplansmania.fr/article/lays-pepsico-grand-jeu-joy-instant-gagnant-2026",
+   "desc": "Grand Jeu Joy PepsiCo 2026 : 51 virements bancaires de 1 000€ (1 par semaine), sweats, raquettes, t-shirts Lay's. Instant gagnant toute l'année.",
+   "src": "BonsPlansMania",
+   "prize": "Grand Jeu Joy PepsiCo 2026 : 51 virements bancaires de 1 000€ (1 par semaine), sweats, raquettes, t-shirts Lay's. Instant gagnant toute l'an",
+   "end": "2026-12-31",
+   "types": [
+    "quotidien",
+    "instant"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Maxi Magazine : Jeux Concours Gratuits — Des Lots Chaque Semaine",
+   "url": "https://bonsplansmania.fr/article/maxi-mag-jeux-concours-gagner",
+   "desc": "Maxi Magazine propose des jeux concours gratuits chaque semaine : voyages, électroménager, beauté, mode. Comment participer et maximiser vos chances.",
+   "src": "BonsPlansMania",
+   "prize": "Maxi Magazine propose des jeux concours gratuits chaque semaine : voyages, électroménager, beauté, mode. Comment participer et maximiser vos",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Mont Roucous : des doudous, gourdes bébé et coffrets",
+   "url": "https://bonsplansmania.fr/article/mont-roucous-jeu-concours-bebe-2026",
+   "desc": "Participez aux jeux concours Mont Roucous : doudous lapin, gourdes Le Biberon Français et coffrets bébé à gagner. Eau minérale naturelle pour bébé.",
+   "src": "BonsPlansMania",
+   "prize": "doudous lapin, gourdes Le Biberon Français et coffrets bébé",
+   "end": "2027-02-28",
+   "types": [],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Concours Notre Temps : mots croisés, quiz et voyages",
+   "url": "https://bonsplansmania.fr/article/notretemps-jeux-concours-mots-croises-quiz-voyages-gagner",
+   "desc": "Notre Temps propose une plateforme de jeux concours en ligne : mots croisés, quiz culturels, tirages au sort. Des voyages, produits high-tech et bons cadeaux à gagner régulièrement, accessibles à tous.",
+   "src": "BonsPlansMania",
+   "org": "Notre Temps",
+   "prize": "régulièrement, accessibles à tous",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Jeux concours enfants CitizenKid : des cadeaux à gagner toute l'année",
+   "url": "https://bonsplansmania.fr/article/jeux-concours-enfants-citizenkid-cadeaux-a-gagner",
+   "desc": "Retrouvez les jeux concours enfants et famille proposés régulièrement par CitizenKid : places de cinéma, jouets, livres et autres cadeaux à gagner gratuitement.",
+   "src": "BonsPlansMania",
+   "prize": "des cadeaux",
+   "end": "2026-12-27",
+   "types": [
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Jeux concours Voici : séjours, cadeaux et loisirs à gagner",
+   "url": "https://bonsplansmania.fr/article/voici-jeux-concours-magazine-2026",
+   "desc": "Retrouvez les jeux concours gratuits de Voici : séjours, parcs de loisirs, produits beauté, cadeaux et expériences à gagner régulièrement toute l'année.",
+   "src": "BonsPlansMania",
+   "prize": "séjours, cadeaux et loisirs",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Concours Duval Apéro Cocorico 2026 : 6 Verres Ballon à Gagner",
+   "url": "https://bonsplansmania.fr/article/concours-duval-apero-cocorico-2026-6-verres-ballon-instants-gagnants",
+   "desc": "Concours Duval Apéro Cocorico du 1er juin au 31 décembre 2026 : 6 verres ballon Duval à gagner chaque jour (214 lots au total) par instants gagnants. Sans obligation d'achat, gratuit, France métropolitaine. À défaut, bon de réduction de 1€.",
+   "src": "BonsPlansMania",
+   "org": "Duval Apéro Cocorico",
+   "prize": "6 Verres Ballon",
+   "end": "2026-12-31",
+   "types": [
+    "quotidien",
+    "instant",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Concours Comptoir de la Mer : 1 sac TBS ou Armor Lux par mois",
+   "url": "https://bonsplansmania.fr/article/concours-comptoir-de-la-mer-tirage-mensuel-sacs-armor-lux-tbs-2026",
+   "desc": "Tirage au sort mensuel Comptoir de la Mer toute l'année 2026 : sacs TBS Stripbow, Armor Lux, Marinéo + box Smartbox + chèque cadeau. Gratuit, 1 participation/mois.",
+   "src": "BonsPlansMania",
+   "org": "Comptoir de la Mer",
+   "prize": "Tirage au sort mensuel Comptoir de la Mer toute l'année 2026 : sacs TBS Stripbow, Armor Lux, Marinéo + box Smartbox + chèque cadeau. Gratuit",
+   "end": "2026-12-31",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
+  {
+   "title": "Concours Nicolas Feuillatte 50 ans : 50 e",
+   "url": "https://bonsplansmania.fr/article/concours-nicolas-feuillatte-50-ans-50-ecartes-thefork-150-euros-mai-decembre-2026",
+   "desc": "Pour ses 50 ans, Nicolas Feuillatte met en jeu 50 e-cartes cadeaux TheFork d'une valeur de 150€ chacune (réservation restaurants), du 1er mai au 31 décembre 2026. Participation gratuite, sans obligation d'achat, 1 participation par mois. Tirage au sort le premier mercredi de chaque mois (6-7 gagnants/mois).",
+   "src": "BonsPlansMania",
+   "org": "Nicolas Feuillatte 50 ans",
+   "prize": "Pour ses 50 ans, Nicolas Feuillatte met en jeu 50 e-cartes cadeaux TheFork d'une valeur de 150€ chacune (réservation restaurants), du 1er ma",
+   "end": "2026-12-31",
+   "types": [
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-18T11:50:11.986Z"
+  },
   {
    "title": "Gagnez une routine Max White complète, Colgate",
    "url": "https://www.jeu-concours.biz/2026/12/15/concours-colgate-gagner-routine-max-white-complete.html",
