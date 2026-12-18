@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-18T11:50:11.986Z",
- "count": 115,
+ "updatedAt": "2026-12-18T17:43:58.411Z",
+ "count": 116,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,19 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Gagnez un séjour d'une semaine au Vietnam avec vols",
+   "url": "https://www.jeu-concours.biz/2026/12/14/concours-intrepid-travel-gagner-sejour-semaine-vietnam-vols-intrepidtravelfr.html",
+   "desc": "Gagnez un séjour d'une semaine au Vietnam avec vols aller-retour depuis Paris. Participez vite pour vivre cette expérience unique avec intrepidtravel.fr !",
+   "src": "Jeu-Concours.biz",
+   "org": "n°486929",
+   "prize": "un séjour d'une semaine au Vietnam avec vols aller-retour depuis Paris",
+   "types": [
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-18T17:43:58.411Z"
+  },
   {
    "title": "Jeu concours La Villageoise : gagnez une lunchbox jusqu’au 18 décembre 2026",
    "url": "https://bonsplansmania.fr/article/concours-la-villageoise-lunchbox-decembre-2026",
