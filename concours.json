@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-19T05:46:03.354Z",
- "count": 114,
+ "updatedAt": "2026-12-19T17:39:25.718Z",
+ "count": 120,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,84 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Concours St Hubert : vélo électrique Décathlon 1 100 € à gagner",
+   "url": "https://bonsplansmania.fr/article/st-hubert-concours-velo-electrique-decathlon-2026",
+   "desc": "St Hubert organise un tirage au sort gratuit jusqu'au 20 décembre 2026 : gagnez un bon d'achat Decathlon de 1 100€ pour un vélo électrique. Répondez à des questions sur les produits Oméga 3 St Hubert.",
+   "src": "BonsPlansMania",
+   "org": "St Hubert",
+   "prize": "vélo électrique Décathlon 1 100 €",
+   "end": "2026-12-20",
+   "types": [
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-19T17:39:25.718Z"
+  },
+  {
+   "title": "Jeux RIFFX, comment tenter de rencontrer Mosimann à Paris ?",
+   "url": "https://bonsplansmania.fr/article/concours-riffx-places-concerts-2026",
+   "desc": "Le Dream Tour de Mosimann fait étape à l’Accor Arena le 16 octobre 2027. RIFFX propose de gagner deux places, une rencontre et une nuit à Paris.",
+   "src": "BonsPlansMania",
+   "prize": "Le Dream Tour de Mosimann fait étape à l’Accor Arena le 16 octobre 2027. RIFFX propose de gagner deux places, une rencontre et une nuit à Pa",
+   "end": "2027-05-16",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-19T17:39:25.718Z"
+  },
+  {
+   "title": "RTS FM, des places à gagner pour les matchs de la région",
+   "url": "https://bonsplansmania.fr/article/concours-rts-fm-novembre-2026",
+   "desc": "RTS FM présente notamment les Centurions de Narbonne, Montpellier Volley et le BLMA. Chaque rencontre a son propre jeu.",
+   "src": "BonsPlansMania",
+   "prize": "pour les matchs de la région Clôture à vérifier",
+   "end": "2026-12-27",
+   "types": [],
+   "enriched": true,
+   "first": "2026-12-19T17:39:25.718Z"
+  },
+  {
+   "title": "Envie de Plus, comment demander le remboursement d’un produit ?",
+   "url": "https://bonsplansmania.fr/article/envie-de-plus-jeu-1-achat-produit-offert-oral-b-head-shoulders-2026",
+   "desc": "L’opération « 1 achat = 1 produit offert » concerne les achats éligibles du 28 septembre 2026 au 31 mars 2027, dans la limite des stocks disponibles.",
+   "src": "BonsPlansMania",
+   "prize": "L’opération « 1 achat = 1 produit offert » concerne les achats éligibles du 28 septembre 2026 au 31 mars 2027, dans la limite des stocks dis",
+   "end": "2027-03-31",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-19T17:39:25.718Z"
+  },
+  {
+   "title": "Jeux et concours Familiscope — où consulter les opérations ?",
+   "url": "https://bonsplansmania.fr/article/jeux-concours-enfants-familiscope-cadeaux-a-gagner",
+   "desc": "Familiscope regroupe ses jeux pour les familles sur une page dédiée. Les livres et sorties proposés varient selon les éditions.",
+   "src": "BonsPlansMania",
+   "prize": "Familiscope regroupe ses jeux pour les familles sur une page dédiée. Les livres et sorties proposés varient selon les éditions.",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-19T17:39:25.718Z"
+  },
+  {
+   "title": "Jeux et concours Joy PepsiCo — où consulter les opérations ?",
+   "url": "https://bonsplansmania.fr/article/joy-pepsico-jeu-concours-lays-doritos-pepsi-gains-2026",
+   "desc": "La plateforme Joy réunit plusieurs jeux de marques PepsiCo. Les anciennes dotations et les offres KFC du printemps ne sont plus confirmées.",
+   "src": "BonsPlansMania",
+   "prize": "La plateforme Joy réunit plusieurs jeux de marques PepsiCo. Les anciennes dotations et les offres KFC du printemps ne sont plus confirmées.",
+   "end": "2026-12-27",
+   "types": [
+    "instant"
+   ],
+   "enriched": true,
+   "first": "2026-12-19T17:39:25.718Z"
+  },
   {
    "title": "Gagnez un séjour d'une semaine au Vietnam avec vols",
    "url": "https://www.jeu-concours.biz/2026/12/14/concours-intrepid-travel-gagner-sejour-semaine-vietnam-vols-intrepidtravelfr.html",
