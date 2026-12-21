@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-21T06:08:06.771Z",
- "count": 117,
+ "updatedAt": "2026-12-21T11:55:00.339Z",
+ "count": 118,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,19 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Concours UCPA Jackpot Givré : 3 séjours à gagner jusqu’au 22 décembre",
+   "url": "https://bonsplansmania.fr/article/concours-ucpa-jackpot-givre-sejours-decembre-2026",
+   "desc": "Tentez de gagner un séjour neige, un séjour sportif à l’étranger ou une aventure Sport Trotter jusqu’à 1 700 €. L’UCPA offre aussi un bon de 5 % à chaque participant.",
+   "src": "BonsPlansMania",
+   "org": "UCPA Jackpot Givré",
+   "prize": "3 séjours",
+   "end": "2026-12-22",
+   "types": [],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-21T11:55:00.339Z"
+  },
   {
    "title": "Gagnez un séjour au ski à Doucy-Valmorel",
    "url": "https://www.jeu-concours.biz/2026/12/21/concours-m6-gagner-sejour-ski-doucy-valmorel.html",
