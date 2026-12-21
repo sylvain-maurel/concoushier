@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-21T11:55:00.339Z",
- "count": 118,
+ "updatedAt": "2026-12-21T17:51:32.553Z",
+ "count": 119,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,19 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Quiz de fin d’année Aboca Life Cercle : 10 produits à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-aboca-life-cercle-quiz-fin-annee-2026",
+   "desc": "Répondez aux 10 questions du quiz Aboca Life Cercle avant la fin du 28 décembre. Les 10 participants les plus rapides à faire un sans-faute recevront chacun un produit Aboca.",
+   "src": "BonsPlansMania",
+   "prize": "10 produits Aboca",
+   "end": "2026-12-28",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-21T17:51:32.553Z"
+  },
   {
    "title": "Concours UCPA Jackpot Givré : 3 séjours à gagner jusqu’au 22 décembre",
    "url": "https://bonsplansmania.fr/article/concours-ucpa-jackpot-givre-sejours-decembre-2026",
