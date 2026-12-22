@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-22T05:57:17.209Z",
- "count": 120,
+ "updatedAt": "2026-12-22T17:52:23.536Z",
+ "count": 121,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,22 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Concours Klorane × Calor, 5 lots pour prendre soin de vos cheveux",
+   "url": "https://bonsplansmania.fr/article/concours-klorane-calor-gloss-hydratant-decembre-2026",
+   "desc": "Un lisseur à air, une brosse soufflante ou un multistyler ? Chaque gagnant recevra un appareil Calor avec le duo Gloss Hydratant de Klorane. Jouez avant le 24 décembre à 23 h 59.",
+   "src": "BonsPlansMania",
+   "org": "Klorane × Calor",
+   "prize": "avec le duo Gloss Hydratant Jusqu’au 24 décembre 2026",
+   "end": "2026-12-24",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-22T17:52:23.536Z"
+  },
   {
    "title": "Gagnez un smartphone iPhone Duo 256 Go",
    "url": "https://www.jeu-concours.biz/2026/12/22/concours-lebonnumero-gagner-smartphone-iphone-duo-256-go.html",
