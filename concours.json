@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-23T05:57:00.057Z",
- "count": 118,
+ "updatedAt": "2026-12-23T11:52:14.824Z",
+ "count": 120,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,34 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Ekosport × Orage : un séjour à Chamonix pour deux à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-ekosport-orage-ski-randonnee-chamonix-2027",
+   "desc": "Une nuit à Chamonix et une journée de ski de randonnée avec un guide Orage, les 12 et 13 mars 2027. Le transport des deux participants est pris en charge.",
+   "src": "BonsPlansMania",
+   "prize": "Jusqu’au 31 janvier 2027 à 23:59 (Paris)",
+   "end": "2027-01-31",
+   "types": [
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-23T11:52:14.824Z"
+  },
+  {
+   "title": "Calendrier de l’Avent MyRugby TOP 14 : cadeaux rugby et surprises en décembre 2026",
+   "url": "https://bonsplansmania.fr/article/concours-top14-myrugby-calendrier-avent-2026",
+   "desc": "MyRugby annonce des places pour la finale du TOP 14, des ballons, une montre et d’autres cadeaux. Compte membre requis ; conditions détaillées à vérifier avant de jouer.",
+   "src": "BonsPlansMania",
+   "org": "MyRugby TOP 14",
+   "prize": "MyRugby annonce des places pour la finale du TOP 14, des ballons, une montre et d’autres cadeaux. Compte membre requis ; conditions détaillé",
+   "end": "2027-01-31",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-23T11:52:14.824Z"
+  },
   {
    "title": "Concours Klorane × Calor, 5 lots pour prendre soin de vos cheveux",
    "url": "https://bonsplansmania.fr/article/concours-klorane-calor-gloss-hydratant-decembre-2026",
