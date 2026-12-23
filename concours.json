@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-22T17:52:23.536Z",
- "count": 121,
+ "updatedAt": "2026-12-23T05:57:00.057Z",
+ "count": 118,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -49,19 +49,6 @@
    ],
    "enriched": true,
    "first": "2026-12-21T17:51:32.553Z"
-  },
-  {
-   "title": "Concours UCPA Jackpot Givré : 3 séjours à gagner jusqu’au 22 décembre",
-   "url": "https://bonsplansmania.fr/article/concours-ucpa-jackpot-givre-sejours-decembre-2026",
-   "desc": "Tentez de gagner un séjour neige, un séjour sportif à l’étranger ou une aventure Sport Trotter jusqu’à 1 700 €. L’UCPA offre aussi un bon de 5 % à chaque participant.",
-   "src": "BonsPlansMania",
-   "org": "UCPA Jackpot Givré",
-   "prize": "3 séjours",
-   "end": "2026-12-22",
-   "types": [],
-   "achat": false,
-   "enriched": true,
-   "first": "2026-12-21T11:55:00.339Z"
   },
   {
    "title": "Gagnez un séjour au ski à Doucy-Valmorel",
@@ -322,20 +309,6 @@
    "types": [
     "quotidien",
     "tirage"
-   ],
-   "enriched": true,
-   "first": "2026-12-18T11:50:11.986Z"
-  },
-  {
-   "title": "Calendrier de l’Avent MyRugby TOP 14 : cadeaux rugby et surprises en décembre 2026",
-   "url": "https://bonsplansmania.fr/article/concours-top14-myrugby-calendrier-avent-2026",
-   "desc": "MyRugby annonce des places pour la finale du TOP 14, des ballons, une montre et d’autres cadeaux. Compte membre requis ; conditions détaillées à vérifier avant de jouer.",
-   "src": "BonsPlansMania",
-   "org": "MyRugby TOP 14",
-   "prize": "MyRugby annonce des places pour la finale du TOP 14, des ballons, une montre et d’autres cadeaux. Compte membre requis ; conditions détaillé",
-   "end": "2026-12-22",
-   "types": [
-    "quotidien"
    ],
    "enriched": true,
    "first": "2026-12-18T11:50:11.986Z"
@@ -800,20 +773,6 @@
     "tirage"
    ],
    "achat": false,
-   "enriched": true,
-   "first": "2026-12-15T06:50:49.365Z"
-  },
-  {
-   "title": "TOP 14",
-   "url": "https://bonsplansmania.fr/article/concours-top14-ballon-boxing-day-myrugby-2026",
-   "desc": "Envie d’ajouter un ballon collector à votre collection de rugby ? MyRugby propose aux supporters de tenter leur chance avant les fêtes.",
-   "src": "BonsPlansMania",
-   "org": "top14 ballon boxing day myrugby",
-   "prize": "Envie d’ajouter un ballon collector à votre collection de rugby ? MyRugby propose aux supporters de tenter leur chance avant les fêtes.",
-   "end": "2026-12-22",
-   "types": [
-    "quotidien"
-   ],
    "enriched": true,
    "first": "2026-12-15T06:50:49.365Z"
   },
