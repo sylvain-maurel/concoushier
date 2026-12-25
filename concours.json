@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-25T06:00:06.403Z",
- "count": 82,
+ "updatedAt": "2026-12-25T11:48:40.812Z",
+ "count": 85,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,49 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Calendrier de l’Avent Jack & Jones 2026 : des cadeaux et un an de jeans à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-calendrier-avent-jack-jones-2026",
+   "desc": "Jack & Jones propose des surprises de l’Avent aux membres &CLUB, avec une participation par semaine et un tirage au sort pour gagner un an de jeans.",
+   "src": "BonsPlansMania",
+   "org": "Jack & Jones",
+   "prize": "des cadeaux et un an de jeans",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-25T11:48:40.812Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Gigamic 2026 : des jeux à gagner chaque jour",
+   "url": "https://bonsplansmania.fr/article/concours-gigamic-calendrier-avent-2026",
+   "desc": "Gigamic propose d’ouvrir une case chaque jour pour tenter de gagner des jeux. Formulaire d’inscription accessible, conditions détaillées non confirmées.",
+   "src": "BonsPlansMania",
+   "org": "Gigamic",
+   "prize": "des jeux",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-25T11:48:40.812Z"
+  },
+  {
+   "title": "Concours Notre Temps : mots croisés, quiz et voyages",
+   "url": "https://bonsplansmania.fr/article/notretemps-jeux-concours-mots-croises-quiz-voyages-gagner",
+   "desc": "Notre Temps propose une plateforme de jeux concours en ligne : mots croisés, quiz culturels, tirages au sort. Des voyages, produits high-tech et bons cadeaux à gagner régulièrement, accessibles à tous.",
+   "src": "BonsPlansMania",
+   "org": "Notre Temps",
+   "prize": "régulièrement, accessibles à tous",
+   "end": "2027-01-31",
+   "types": [
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-25T11:48:40.812Z"
+  },
   {
    "title": "Ekosport × Orage : un séjour à Chamonix pour deux à gagner",
    "url": "https://bonsplansmania.fr/article/concours-ekosport-orage-ski-randonnee-chamonix-2027",
