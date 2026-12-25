@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-25T11:48:40.812Z",
- "count": 85,
+ "updatedAt": "2026-12-25T17:46:23.276Z",
+ "count": 87,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,34 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Calendrier de l’Avent Vulcania 2026 : sorties, nuit d’hôtel et cadeaux à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-vulcania-calendrier-avent-2026",
+   "desc": "Du 1er au 25 décembre, ouvrez la case du calendrier Vulcania : billets de parcs, spectacles, activités et nuit d’hôtel. Une participation par jour, avec de nombreux lots à utiliser en Auvergne.",
+   "src": "BonsPlansMania",
+   "org": "Vulcania",
+   "prize": "sorties, nuit d’hôtel et cadeaux",
+   "end": "2026-12-25",
+   "types": [
+    "quotidien",
+    "instant",
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-25T17:46:23.276Z"
+  },
+  {
+   "title": "Jeu de Noël IN’OYA, où vérifier les modalités ?",
+   "url": "https://bonsplansmania.fr/article/concours-inoya-jackpot-beaute-noel-5-soins-2026",
+   "desc": "La fenêtre du jeu IN’OYA n’était pas visible lors du contrôle du 19 décembre. La participation pour les cinq soins unifiants reste à confirmer.",
+   "src": "BonsPlansMania",
+   "org": "IN’OYA",
+   "prize": "La fenêtre du jeu IN’OYA n’était pas visible lors du contrôle du 19 décembre. La participation pour les cinq soins unifiants reste à confirm",
+   "end": "2026-12-25",
+   "types": [],
+   "enriched": true,
+   "first": "2026-12-25T17:46:23.276Z"
+  },
   {
    "title": "Calendrier de l’Avent Jack & Jones 2026 : des cadeaux et un an de jeans à gagner",
    "url": "https://bonsplansmania.fr/article/concours-calendrier-avent-jack-jones-2026",
