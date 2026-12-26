@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-26T11:42:13.492Z",
- "count": 62,
+ "updatedAt": "2026-12-26T17:41:23.209Z",
+ "count": 72,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,149 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Calendrier de l’Avent Parc Spirou et Wave Island 2026 : billets, Pass Saison et goodies à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-calendrier-avent-parc-spirou-wave-island-2026",
+   "desc": "Parc Spirou Provence et Wave Island proposent huit rendez-vous de Noël avec des billets, Pass Saison et goodies à gagner. Chaque concours reste ouvert 48 heures.",
+   "src": "BonsPlansMania",
+   "org": "Parc Spirou et Wave Island",
+   "prize": "billets, Pass Saison et goodies",
+   "end": "2026-12-26",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-26T17:41:23.209Z"
+  },
+  {
+   "title": "Concours Aldi La Grande Roue : 1 bon 10 € par jour à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-aldi-grande-roue-instant-gagnant-bon-achat-10-euros-2026",
+   "desc": "Aldi La Grande Roue 2026 : instant gagnant gratuit sans obligation d'achat. 1 bon d'achat de 10€ à gagner chaque jour pendant toute l'année 2026 (378 bons au total). Inscription gratuite sur jeu.aldi.fr/grande-roue.",
+   "src": "BonsPlansMania",
+   "org": "Aldi La Grande Roue",
+   "prize": "1 bon 10 € par jour",
+   "end": "2026-12-31",
+   "types": [
+    "quotidien",
+    "instant"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-26T17:41:23.209Z"
+  },
+  {
+   "title": "Concours iCONiKS Vienne : +10 gagnants/jour, Futuroscope à gagner",
+   "url": "https://bonsplansmania.fr/article/sites-iconiks-vienne-jeu-entrees-futuroscope-sejours-2026",
+   "desc": "Jeu gratuit Sites iCONiKS : gagnez chaque jour des entrées Futuroscope, Vallée des Singes, séjours en cabane flottante. +10 gagnants par jour.",
+   "src": "BonsPlansMania",
+   "org": "iCONiKS Vienne",
+   "prize": "+10 gagnants/jour, Futuroscope",
+   "end": "2026-12-31",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-26T17:41:23.209Z"
+  },
+  {
+   "title": "Jeu de Noël IN’OYA, où vérifier les modalités ?",
+   "url": "https://bonsplansmania.fr/article/concours-inoya-jackpot-beaute-noel-5-soins-2026",
+   "desc": "La fenêtre du jeu IN’OYA n’était pas visible lors du contrôle du 19 décembre. La participation pour les cinq soins unifiants reste à confirmer.",
+   "src": "BonsPlansMania",
+   "org": "IN’OYA",
+   "prize": "La fenêtre du jeu IN’OYA n’était pas visible lors du contrôle du 19 décembre. La participation pour les cinq soins unifiants reste à confirm",
+   "end": "2026-12-27",
+   "types": [],
+   "enriched": true,
+   "first": "2026-12-26T17:41:23.209Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Jack & Jones 2026 : des cadeaux et un an de jeans à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-calendrier-avent-jack-jones-2026",
+   "desc": "Jack & Jones propose des surprises de l’Avent aux membres &CLUB, avec une participation par semaine et un tirage au sort pour gagner un an de jeans.",
+   "src": "BonsPlansMania",
+   "org": "Jack & Jones",
+   "prize": "des cadeaux et un an de jeans",
+   "end": "2027-01-31",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-26T17:41:23.209Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Bioderma 2026 : routines, trousses et offres dans la popup",
+   "url": "https://bonsplansmania.fr/article/concours-bioderma-calendrier-avent-2026",
+   "desc": "Découvrez le calendrier Bioderma annoncé 100 % gagnant dans une popup : routines, trousses et offres exclusives. Conditions de participation et d’utilisation des cadeaux à confirmer.",
+   "src": "BonsPlansMania",
+   "org": "Bioderma",
+   "prize": "Découvrez le calendrier Bioderma annoncé 100 % gagnant dans une popup : routines, trousses et offres exclusives. Conditions de participation",
+   "end": "2026-12-27",
+   "types": [
+    "quotidien",
+    "instant",
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-26T17:41:23.209Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Etam 2026 : une nouvelle case chaque jour à 8 h",
+   "url": "https://bonsplansmania.fr/article/concours-etam-calendrier-avent-2026",
+   "desc": "Etam annonce des surprises et des cadeaux à gagner dans son calendrier de l’Avent. Une nouvelle case s’ouvre chaque jour à 8 h, selon le visuel transmis.",
+   "src": "BonsPlansMania",
+   "org": "Etam",
+   "prize": "dans son calendrier de l’Avent",
+   "end": "2027-01-31",
+   "types": [
+    "quotidien"
+   ],
+   "enriched": true,
+   "first": "2026-12-26T17:41:23.209Z"
+  },
+  {
+   "title": "Jeu NUOO — comment vérifier si la roue est accessible ?",
+   "url": "https://bonsplansmania.fr/article/jeu-nuoo-roue-calendrier-avent-cadeaux-2026",
+   "desc": "La fenêtre du jeu NUOO n’était pas visible lors du contrôle du 19 décembre. La participation pour le calendrier de l’Avent reste à confirmer.",
+   "src": "BonsPlansMania",
+   "prize": "La fenêtre du jeu NUOO n’était pas visible lors du contrôle du 19 décembre. La participation pour le calendrier de l’Avent reste à confirmer",
+   "end": "2026-12-27",
+   "types": [
+    "quotidien",
+    "instant"
+   ],
+   "enriched": true,
+   "first": "2026-12-26T17:41:23.209Z"
+  },
+  {
+   "title": "Jeux concours Aubert, où trouver le lot du mois ?",
+   "url": "https://bonsplansmania.fr/article/aubert-jeux-concours-puericulture-bebe-cybex-chicco-sauthon",
+   "desc": "Aubert présente son Grand Jeu et relaie aussi des concours sur les réseaux sociaux. Les lots changent au fil des mois.",
+   "src": "BonsPlansMania",
+   "prize": "Aubert présente son Grand Jeu et relaie aussi des concours sur les réseaux sociaux. Les lots changent au fil des mois.",
+   "end": "2027-02-28",
+   "types": [],
+   "enriched": true,
+   "first": "2026-12-26T17:41:23.209Z"
+  },
+  {
+   "title": "Concours Love & Green 15 ans : 100% gagnant (cartes, produits)",
+   "url": "https://bonsplansmania.fr/article/jeu-concours-love-and-green-15-ans-100-pourcent-gagnant-2026",
+   "desc": "Love & Green fête ses 15 ans avec un jeu 100% gagnant : cartes cadeaux, produits gratuits et bons de réduction. Achetez un produit, jouez, gagnez !",
+   "src": "BonsPlansMania",
+   "org": "Love & Green 15 ans",
+   "prize": "Love & Green fête ses 15 ans avec un jeu 100% gagnant : cartes cadeaux, produits gratuits et bons de réduction. Achetez un produit, jouez, g",
+   "end": "2027-02-28",
+   "types": [
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-26T17:41:23.209Z"
+  },
   {
    "title": "Concours de Noël Chikin Bang : PS5 avec GTA 6 ou masque LED à gagner",
    "url": "https://bonsplansmania.fr/article/concours-noel-chikin-bang-coca-cola-ps5-masque-led-2026",
