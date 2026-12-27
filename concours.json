@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-26T17:41:23.209Z",
- "count": 72,
+ "updatedAt": "2026-12-27T05:52:13.084Z",
+ "count": 70,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,21 +8,6 @@
  ],
  "errors": [],
  "items": [
-  {
-   "title": "Calendrier de l’Avent Parc Spirou et Wave Island 2026 : billets, Pass Saison et goodies à gagner",
-   "url": "https://bonsplansmania.fr/article/concours-calendrier-avent-parc-spirou-wave-island-2026",
-   "desc": "Parc Spirou Provence et Wave Island proposent huit rendez-vous de Noël avec des billets, Pass Saison et goodies à gagner. Chaque concours reste ouvert 48 heures.",
-   "src": "BonsPlansMania",
-   "org": "Parc Spirou et Wave Island",
-   "prize": "billets, Pass Saison et goodies",
-   "end": "2026-12-26",
-   "types": [
-    "quotidien",
-    "tirage"
-   ],
-   "enriched": true,
-   "first": "2026-12-26T17:41:23.209Z"
-  },
   {
    "title": "Concours Aldi La Grande Roue : 1 bon 10 € par jour à gagner",
    "url": "https://bonsplansmania.fr/article/concours-aldi-grande-roue-instant-gagnant-bon-achat-10-euros-2026",
@@ -887,22 +872,6 @@
    "org": "afflelou roue ephemere",
    "prize": "Tentez l’instant gagnant L’ÉPHÉMÈRE jusqu’au 31 décembre : Ticket d’Or de 24 boîtes de lentilles ou bon de 10 € réservé à la gamme. Une part",
    "end": "2026-12-31",
-   "types": [
-    "quotidien",
-    "instant"
-   ],
-   "achat": false,
-   "enriched": true,
-   "first": "2026-12-02T12:25:05.474Z"
-  },
-  {
-   "title": "Calendrier de l’Avent Aix en Bus 2026 : des cadeaux à retirer à Aix-en",
-   "url": "https://bonsplansmania.fr/article/concours-aix-en-bus-calendrier-avent-2026",
-   "desc": "Aix en Bus propose des cadeaux locaux par instants gagnants. Retrait obligatoire à Aix-en-Provence.",
-   "src": "BonsPlansMania",
-   "org": "aix en bus calendrier avent",
-   "prize": "Aix en Bus propose des cadeaux locaux par instants gagnants. Retrait obligatoire à Aix-en-Provence.",
-   "end": "2026-12-26",
    "types": [
     "quotidien",
     "instant"
