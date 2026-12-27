@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-27T05:52:13.084Z",
- "count": 70,
+ "updatedAt": "2026-12-27T11:47:26.695Z",
+ "count": 71,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,21 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Calendrier Paris Basketball 2026 : maillots, expériences et cadeaux à gagner en décembre",
+   "url": "https://bonsplansmania.fr/article/concours-paris-basketball-calendrier-avent-2026",
+   "desc": "Le calendrier Paris Basketball propose 24 cases et des tirages au sort sans achat. Adultes de France métropolitaine, inscription aux e-mails billetterie obligatoire.",
+   "src": "BonsPlansMania",
+   "org": "Paris Basketball",
+   "prize": "maillots, expériences et cadeaux",
+   "end": "2026-12-31",
+   "types": [
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-27T11:47:26.695Z"
+  },
   {
    "title": "Concours Aldi La Grande Roue : 1 bon 10 € par jour à gagner",
    "url": "https://bonsplansmania.fr/article/concours-aldi-grande-roue-instant-gagnant-bon-achat-10-euros-2026",
