@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-27T11:47:26.695Z",
- "count": 71,
+ "updatedAt": "2026-12-28T06:09:05.709Z",
+ "count": 61,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,45 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Casting Blancheporte 2027, devenez mannequin d’un jour dès 45 ans",
+   "url": "https://bonsplansmania.fr/article/casting-blancheporte-femmes-45-ans-mannequin-2027",
+   "desc": "Quatre femmes passeront une journée devant l’objectif dans la métropole lilloise. Blancheporte prend en charge le transport et deux nuits d’hôtel.",
+   "src": "BonsPlansMania",
+   "prize": "Quatre femmes passeront une journée devant l’objectif dans la métropole lilloise. Blancheporte prend en charge le transport et deux nuits d’",
+   "end": "2027-01-31",
+   "types": [],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-28T06:09:05.709Z"
+  },
+  {
+   "title": "Les Étoiles de la Ligue 1 : deux places VIP pour un match à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-ligue1-les-etoiles-noel-2026",
+   "desc": "La story officielle Ligue 1 renvoie vers un jeu de mémoire pour tenter de gagner deux places VIP. Conditions détaillées en attente.",
+   "src": "BonsPlansMania",
+   "prize": "deux places VIP pour un match",
+   "end": "2027-01-18",
+   "types": [],
+   "enriched": true,
+   "first": "2026-12-28T06:09:05.709Z"
+  },
+  {
+   "title": "Calendrier de l’Avent PSG 2026 : des jeux et des cadeaux à découvrir chaque jour",
+   "url": "https://bonsplansmania.fr/article/concours-psg-calendrier-avent-2026",
+   "desc": "Le Paris Saint-Germain présente 24 cases avec des jeux et des cadeaux de ses partenaires. L’accès à la première case nécessite un compte MyParis gratuit.",
+   "src": "BonsPlansMania",
+   "org": "PSG",
+   "prize": "Le Paris Saint-Germain présente 24 cases avec des jeux et des cadeaux de ses partenaires. L’accès à la première case nécessite un compte MyP",
+   "end": "2027-01-18",
+   "types": [
+    "quotidien",
+    "instant",
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-28T06:09:05.709Z"
+  },
   {
    "title": "Calendrier Paris Basketball 2026 : maillots, expériences et cadeaux à gagner en décembre",
    "url": "https://bonsplansmania.fr/article/concours-paris-basketball-calendrier-avent-2026",
@@ -56,18 +95,6 @@
    "first": "2026-12-26T17:41:23.209Z"
   },
   {
-   "title": "Jeu de Noël IN’OYA, où vérifier les modalités ?",
-   "url": "https://bonsplansmania.fr/article/concours-inoya-jackpot-beaute-noel-5-soins-2026",
-   "desc": "La fenêtre du jeu IN’OYA n’était pas visible lors du contrôle du 19 décembre. La participation pour les cinq soins unifiants reste à confirmer.",
-   "src": "BonsPlansMania",
-   "org": "IN’OYA",
-   "prize": "La fenêtre du jeu IN’OYA n’était pas visible lors du contrôle du 19 décembre. La participation pour les cinq soins unifiants reste à confirm",
-   "end": "2026-12-27",
-   "types": [],
-   "enriched": true,
-   "first": "2026-12-26T17:41:23.209Z"
-  },
-  {
    "title": "Calendrier de l’Avent Jack & Jones 2026 : des cadeaux et un an de jeans à gagner",
    "url": "https://bonsplansmania.fr/article/concours-calendrier-avent-jack-jones-2026",
    "desc": "Jack & Jones propose des surprises de l’Avent aux membres &CLUB, avec une participation par semaine et un tirage au sort pour gagner un an de jeans.",
@@ -83,22 +110,6 @@
    "first": "2026-12-26T17:41:23.209Z"
   },
   {
-   "title": "Calendrier de l’Avent Bioderma 2026 : routines, trousses et offres dans la popup",
-   "url": "https://bonsplansmania.fr/article/concours-bioderma-calendrier-avent-2026",
-   "desc": "Découvrez le calendrier Bioderma annoncé 100 % gagnant dans une popup : routines, trousses et offres exclusives. Conditions de participation et d’utilisation des cadeaux à confirmer.",
-   "src": "BonsPlansMania",
-   "org": "Bioderma",
-   "prize": "Découvrez le calendrier Bioderma annoncé 100 % gagnant dans une popup : routines, trousses et offres exclusives. Conditions de participation",
-   "end": "2026-12-27",
-   "types": [
-    "quotidien",
-    "instant",
-    "tirage"
-   ],
-   "enriched": true,
-   "first": "2026-12-26T17:41:23.209Z"
-  },
-  {
    "title": "Calendrier de l’Avent Etam 2026 : une nouvelle case chaque jour à 8 h",
    "url": "https://bonsplansmania.fr/article/concours-etam-calendrier-avent-2026",
    "desc": "Etam annonce des surprises et des cadeaux à gagner dans son calendrier de l’Avent. Une nouvelle case s’ouvre chaque jour à 8 h, selon le visuel transmis.",
@@ -108,20 +119,6 @@
    "end": "2027-01-31",
    "types": [
     "quotidien"
-   ],
-   "enriched": true,
-   "first": "2026-12-26T17:41:23.209Z"
-  },
-  {
-   "title": "Jeu NUOO — comment vérifier si la roue est accessible ?",
-   "url": "https://bonsplansmania.fr/article/jeu-nuoo-roue-calendrier-avent-cadeaux-2026",
-   "desc": "La fenêtre du jeu NUOO n’était pas visible lors du contrôle du 19 décembre. La participation pour le calendrier de l’Avent reste à confirmer.",
-   "src": "BonsPlansMania",
-   "prize": "La fenêtre du jeu NUOO n’était pas visible lors du contrôle du 19 décembre. La participation pour le calendrier de l’Avent reste à confirmer",
-   "end": "2026-12-27",
-   "types": [
-    "quotidien",
-    "instant"
    ],
    "enriched": true,
    "first": "2026-12-26T17:41:23.209Z"
@@ -392,17 +389,6 @@
    "first": "2026-12-19T17:39:25.718Z"
   },
   {
-   "title": "RTS FM, des places à gagner pour les matchs de la région",
-   "url": "https://bonsplansmania.fr/article/concours-rts-fm-novembre-2026",
-   "desc": "RTS FM présente notamment les Centurions de Narbonne, Montpellier Volley et le BLMA. Chaque rencontre a son propre jeu.",
-   "src": "BonsPlansMania",
-   "prize": "pour les matchs de la région Clôture à vérifier",
-   "end": "2026-12-27",
-   "types": [],
-   "enriched": true,
-   "first": "2026-12-19T17:39:25.718Z"
-  },
-  {
    "title": "Envie de Plus, comment demander le remboursement d’un produit ?",
    "url": "https://bonsplansmania.fr/article/envie-de-plus-jeu-1-achat-produit-offert-oral-b-head-shoulders-2026",
    "desc": "L’opération « 1 achat = 1 produit offert » concerne les achats éligibles du 28 septembre 2026 au 31 mars 2027, dans la limite des stocks disponibles.",
@@ -411,19 +397,6 @@
    "end": "2027-03-31",
    "types": [
     "quotidien"
-   ],
-   "enriched": true,
-   "first": "2026-12-19T17:39:25.718Z"
-  },
-  {
-   "title": "Jeux et concours Joy PepsiCo — où consulter les opérations ?",
-   "url": "https://bonsplansmania.fr/article/joy-pepsico-jeu-concours-lays-doritos-pepsi-gains-2026",
-   "desc": "La plateforme Joy réunit plusieurs jeux de marques PepsiCo. Les anciennes dotations et les offres KFC du printemps ne sont plus confirmées.",
-   "src": "BonsPlansMania",
-   "prize": "La plateforme Joy réunit plusieurs jeux de marques PepsiCo. Les anciennes dotations et les offres KFC du printemps ne sont plus confirmées.",
-   "end": "2026-12-27",
-   "types": [
-    "instant"
    ],
    "enriched": true,
    "first": "2026-12-19T17:39:25.718Z"
@@ -466,20 +439,6 @@
     "tirage"
    ],
    "achat": false,
-   "enriched": true,
-   "first": "2026-12-18T11:50:11.986Z"
-  },
-  {
-   "title": "Calendrier de l’Avent Son-Vidéo.com 2026 : 24 lots hi-fi et home",
-   "url": "https://bonsplansmania.fr/article/concours-son-video-calendrier-avent-instagram-2026",
-   "desc": "Son-Vidéo.com annonce 24 lots hi-fi et home-cinéma à gagner sur son compte Instagram. Le 1er décembre met en avant une Muse MT-208 AT. Conditions à vérifier.",
-   "src": "BonsPlansMania",
-   "org": "Son-Vidéo.com",
-   "prize": "sur son compte Instagram",
-   "end": "2026-12-27",
-   "types": [
-    "quotidien"
-   ],
    "enriched": true,
    "first": "2026-12-18T11:50:11.986Z"
   },
@@ -536,18 +495,6 @@
    "first": "2026-12-18T11:50:11.986Z"
   },
   {
-   "title": "Concours Familiscope d’octobre 2026 : livres et sorties à gagner",
-   "url": "https://bonsplansmania.fr/article/familiscope-concours-famille-enfants-2026",
-   "desc": "Découvrez les concours Familiscope d’octobre 2026 : livres jeunesse, entrées au Parc Astérix, places pour le Puy du Fou et sorties en famille.",
-   "src": "BonsPlansMania",
-   "org": "Familiscope d’octobre",
-   "prize": "livres et sorties",
-   "end": "2026-12-27",
-   "types": [],
-   "enriched": true,
-   "first": "2026-12-18T11:50:11.986Z"
-  },
-  {
    "title": "Concours Aubert x Baby Brezza : 3 appareils pour biberons à gagner",
    "url": "https://bonsplansmania.fr/article/concours-aubert-baby-brezza-preparateurs-sterilisateurs-octobre-2026",
    "desc": "Participez au Grand Jeu Aubert x Baby Brezza pour tenter de gagner des préparateurs et stérilisateurs de biberons. Valeur totale annoncée : 468,90 €.",
@@ -558,47 +505,6 @@
    "types": [
     "tirage"
    ],
-   "enriched": true,
-   "first": "2026-12-18T11:50:11.986Z"
-  },
-  {
-   "title": "Jeu Concours MAPA Assurances : Croisière 3 000€ + Lots Mensuels",
-   "url": "https://bonsplansmania.fr/article/jeu-concours-mapa-assurances-grand-jeu-croisiere-lots-2026",
-   "desc": "MAPA Assurances lance son grand jeu 2026 avec une croisière pour 2 (3 000€) et des lots mensuels : Thermomix, iPad, Disneyland, vol en montgolfière. Gratuit.",
-   "src": "BonsPlansMania",
-   "org": "MAPA Assurances",
-   "prize": "MAPA Assurances lance son grand jeu 2026 avec une croisière pour 2 (3 000€) et des lots mensuels : Thermomix, iPad, Disneyland, vol en montg",
-   "end": "2026-12-27",
-   "types": [
-    "tirage"
-   ],
-   "achat": false,
-   "enriched": true,
-   "first": "2026-12-18T11:50:11.986Z"
-  },
-  {
-   "title": "JouéClub Jeux Concours : Places de ciné Peppa Pig et jouets",
-   "url": "https://bonsplansmania.fr/article/joueclub-jeux-concours-jouets-2026",
-   "desc": "Participez aux jeux concours JouéClub : places de cinéma Peppa Pig, jouets Spin Master et cadeaux à gagner. Nouveaux concours régulièrement, participation gratuite.",
-   "src": "BonsPlansMania",
-   "prize": "places de cinéma Peppa Pig, jouets Spin Master et cadeaux",
-   "end": "2026-12-27",
-   "types": [
-    "tirage"
-   ],
-   "achat": false,
-   "enriched": true,
-   "first": "2026-12-18T11:50:11.986Z"
-  },
-  {
-   "title": "Concours Journal de Mickey : jouets, livres, Disneyland à gagner",
-   "url": "https://bonsplansmania.fr/article/journal-de-mickey-concours-disney-enfants-2026",
-   "desc": "Le Journal de Mickey organise des concours réguliers : lots Disney, jouets, jeux vidéo, livres et expériences Disneyland Paris. Participation gratuite en ligne.",
-   "src": "BonsPlansMania",
-   "org": "Journal de Mickey",
-   "prize": "jouets, livres, Disneyland",
-   "end": "2026-12-27",
-   "types": [],
    "enriched": true,
    "first": "2026-12-18T11:50:11.986Z"
   },
@@ -625,19 +531,6 @@
    "prize": "doudous lapin, gourdes Le Biberon Français et coffrets bébé",
    "end": "2027-02-28",
    "types": [],
-   "enriched": true,
-   "first": "2026-12-18T11:50:11.986Z"
-  },
-  {
-   "title": "Jeux concours enfants CitizenKid : des cadeaux à gagner toute l'année",
-   "url": "https://bonsplansmania.fr/article/jeux-concours-enfants-citizenkid-cadeaux-a-gagner",
-   "desc": "Retrouvez les jeux concours enfants et famille proposés régulièrement par CitizenKid : places de cinéma, jouets, livres et autres cadeaux à gagner gratuitement.",
-   "src": "BonsPlansMania",
-   "prize": "des cadeaux",
-   "end": "2026-12-27",
-   "types": [
-    "tirage"
-   ],
    "enriched": true,
    "first": "2026-12-18T11:50:11.986Z"
   },
@@ -702,19 +595,6 @@
    "first": "2026-12-15T18:30:52.139Z"
   },
   {
-   "title": "Jumanji, Bienvenue dans notre monde : 10 invitations au cinéma pour deux et des cadeaux à gagner sur M6+",
-   "url": "https://bonsplansmania.fr/article/concours-m6-jumanji-bienvenue-dans-notre-monde-cinema-2026",
-   "desc": "M6+ offre à 10 gagnants une séance de cinéma pour deux et cinq objets du film Jumanji, Bienvenue dans notre monde. Participez avant le 27 décembre 2026 à 23 h 59.",
-   "src": "BonsPlansMania",
-   "prize": "M6+ offre à 10 gagnants une séance de cinéma pour deux et cinq objets du film Jumanji, Bienvenue dans notre monde. Participez avant le 27 dé",
-   "end": "2026-12-27",
-   "types": [
-    "quotidien"
-   ],
-   "enriched": true,
-   "first": "2026-12-14T12:55:34.257Z"
-  },
-  {
    "title": "Gagnez 1000 euros de bons d'achat",
    "url": "https://www.jeu-concours.biz/2026/12/15/concours-lebonnumero-gagner-1000-euros-bons-achat.html",
    "desc": "Tentez de gagner 1000 euros de bons d'achat pour vos courses en trouvant 6 bons numéros avec LeBonNumero. Participez dès maintenant et tentez votre chance !",
@@ -750,22 +630,6 @@
    ],
    "enriched": true,
    "first": "2026-12-08T18:02:31.191Z"
-  },
-  {
-   "title": "Concours Maxi Parc Astérix : 2 lots de 4 entrées à gagner avant le 27 décembre",
-   "url": "https://bonsplansmania.fr/article/concours-maxi-parc-asterix-noel-27-decembre-2026",
-   "desc": "Maxi met en jeu deux lots de quatre entrées au Parc Astérix. Concours gratuit pour les adultes résidant en France métropolitaine, du 7 au 27 décembre 2026.",
-   "src": "BonsPlansMania",
-   "org": "maxi parc asterix noel 27 decembre",
-   "prize": "Maxi met en jeu deux lots de quatre entrées au Parc Astérix. Concours gratuit pour les adultes résidant en France métropolitaine, du 7 au 27",
-   "end": "2026-12-27",
-   "types": [
-    "quotidien",
-    "tirage"
-   ],
-   "achat": false,
-   "enriched": true,
-   "first": "2026-12-08T12:16:34.764Z"
   },
   {
    "title": "Concours Enjoy Family : une chaise haute Bugaboo Giraffe à gagner",
