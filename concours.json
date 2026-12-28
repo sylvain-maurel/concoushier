@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-28T06:09:05.709Z",
- "count": 61,
+ "updatedAt": "2026-12-28T11:56:20.362Z",
+ "count": 66,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,78 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Concours Shokz Noël 2026 : écouteurs et dossard du Marathon de Paris à gagner",
+   "url": "https://bonsplansmania.fr/article/concours-shokz-liste-souhaits-noel-2026",
+   "desc": "La liste de souhaits Shokz permet de tenter de gagner des lots audio et sportifs jusqu’au 30 décembre. Participation gratuite pour les adultes résidant en France, avec abonnement aux e-mails.",
+   "src": "BonsPlansMania",
+   "org": "Shokz Noël",
+   "prize": "écouteurs et dossard du Marathon de Paris",
+   "end": "2026-12-30",
+   "types": [
+    "quotidien",
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-28T11:56:20.362Z"
+  },
+  {
+   "title": "Concours Purina : 500 € de croquettes à gagner avec Emprunte Mon Toutou",
+   "url": "https://bonsplansmania.fr/article/concours-purina-emprunte-mon-toutou-500-euros-2026",
+   "desc": "Tentez de gagner 500 € de croquettes Purina avec Emprunte Mon Toutou jusqu’au 30 décembre 2026. Gratuit, France métropolitaine, une participation par foyer.",
+   "src": "BonsPlansMania",
+   "org": "Purina",
+   "prize": "500 € de croquettes",
+   "end": "2026-12-30",
+   "types": [
+    "tirage"
+   ],
+   "achat": false,
+   "enriched": true,
+   "first": "2026-12-28T11:56:20.362Z"
+  },
+  {
+   "title": "Jeu de Noël IN’OYA, où vérifier les modalités ?",
+   "url": "https://bonsplansmania.fr/article/concours-inoya-jackpot-beaute-noel-5-soins-2026",
+   "desc": "La fenêtre du jeu IN’OYA n’était pas visible lors du contrôle du 19 décembre. La participation pour les cinq soins unifiants reste à confirmer.",
+   "src": "BonsPlansMania",
+   "org": "IN’OYA",
+   "prize": "La fenêtre du jeu IN’OYA n’était pas visible lors du contrôle du 19 décembre. La participation pour les cinq soins unifiants reste à confirm",
+   "end": "2026-12-31",
+   "types": [],
+   "enriched": true,
+   "first": "2026-12-28T11:56:20.362Z"
+  },
+  {
+   "title": "Calendrier de l’Avent Bioderma 2026 : routines, trousses et offres dans la popup",
+   "url": "https://bonsplansmania.fr/article/concours-bioderma-calendrier-avent-2026",
+   "desc": "Découvrez le calendrier Bioderma annoncé 100 % gagnant dans une popup : routines, trousses et offres exclusives. Conditions de participation et d’utilisation des cadeaux à confirmer.",
+   "src": "BonsPlansMania",
+   "org": "Bioderma",
+   "prize": "Découvrez le calendrier Bioderma annoncé 100 % gagnant dans une popup : routines, trousses et offres exclusives. Conditions de participation",
+   "end": "2026-12-31",
+   "types": [
+    "quotidien",
+    "instant",
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-28T11:56:20.362Z"
+  },
+  {
+   "title": "Jeu NUOO — comment vérifier si la roue est accessible ?",
+   "url": "https://bonsplansmania.fr/article/jeu-nuoo-roue-calendrier-avent-cadeaux-2026",
+   "desc": "La fenêtre du jeu NUOO n’était pas visible lors du contrôle du 19 décembre. La participation pour le calendrier de l’Avent reste à confirmer.",
+   "src": "BonsPlansMania",
+   "prize": "La fenêtre du jeu NUOO n’était pas visible lors du contrôle du 19 décembre. La participation pour le calendrier de l’Avent reste à confirmer",
+   "end": "2026-12-31",
+   "types": [
+    "quotidien",
+    "instant"
+   ],
+   "enriched": true,
+   "first": "2026-12-28T11:56:20.362Z"
+  },
   {
    "title": "Casting Blancheporte 2027, devenez mannequin d’un jour dès 45 ans",
    "url": "https://bonsplansmania.fr/article/casting-blancheporte-femmes-45-ans-mannequin-2027",
