@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-31T13:06:51.321Z",
- "count": 65,
+ "updatedAt": "2026-12-31T22:39:56.879Z",
+ "count": 67,
  "sources": [
   "BonsPlansMania",
   "BonsPlansMania p2",
@@ -8,6 +8,30 @@
  ],
  "errors": [],
  "items": [
+  {
+   "title": "Gagnez un coffret de bombes de chocolat chaud",
+   "url": "https://www.jeu-concours.biz/2027/01/01/test-produits-opinagora-gagner-coffret-bombes-chocolat-chaud.html",
+   "desc": "Tentez d'&ecirc;tre sélectionné(e) pour tester 50 coffrets de bombes de chocolat chaud avec Opinagora. Savourez une boisson chocolatée et donnez votre avis.",
+   "src": "Jeu-Concours.biz",
+   "org": "n°490382",
+   "prize": "Tentez d'&ecirc;tre sélectionné(e) pour tester 50 coffrets de bombes de chocolat chaud avec Opinagora. Savourez une boisson chocolatée et do",
+   "types": [],
+   "enriched": true,
+   "first": "2026-12-31T22:39:56.879Z"
+  },
+  {
+   "title": "Le Génie et toute l'équipe vous souhaitent une magnifique année 2027 !",
+   "url": "https://www.jeu-concours.biz/2027/01/01/concours-bonne-annee-2027-gagner-genie-toute-lequipe-souhaitent-magnifique-annee-2027.html",
+   "desc": "Le Génie et toute l'équipe de Jeu-concours.biz vous souhaitent une belle année 2027 : santé, bonheur et une bo&icirc;te aux lettres remplie de cadeaux !",
+   "src": "Jeu-Concours.biz",
+   "org": "n°490381",
+   "prize": "Le Génie et toute l'équipe de Jeu-concours.biz vous souhaitent une belle année 2027 : santé, bonheur et une bo&icirc;te aux lettres remplie ",
+   "types": [
+    "tirage"
+   ],
+   "enriched": true,
+   "first": "2026-12-31T22:39:56.879Z"
+  },
   {
    "title": "Concours Offrez-moi",
    "url": "https://bonsplansmania.fr/article/concours-offrez-moi-janvier-2027",
